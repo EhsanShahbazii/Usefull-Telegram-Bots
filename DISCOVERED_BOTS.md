@@ -4,22 +4,15 @@
 
 | Bot Name | Handle | Category | Description |
 | --- | --- | --- | --- |
-| **MaxySongBot** | [@maxysongbot](https://t.me/maxysongbot) | `media-downloaders` | A Bot To Download Song
-Written by MaxySpark |
-| **Expense Tracker  Budget** | [@budgetlogbot](https://t.me/budgetlogbot) | `productivity-utilities` | Personal expense tracker: send "12.50 coffee" to log it, auto-categorized. More bots: addthisbot.com |
-| **Comments User  Bot** | [@commentsuserbot](https://t.me/commentsuserbot) | `search-reference` | Enable comments 💬 at telegram channels
+| **Time Zone Converter  Date Helper  Prayer Times** | [@whenisitbot](https://t.me/whenisitbot) | `file-converters` | Write /when fri 20:00 Berlin in a group and every member sees that moment in their own time zone. |
+| **Weathery** | [@weathery_robot](https://t.me/weathery_robot) | `search-reference` | ⚡️ Forecasts for every city on the globe. 
 
-News @CommentsUser
-
-Manual telegra.ph/CommentsUser-en-03-20
-
-By @denisx 🎃 |
-| **Reddit Bot** | [@reddbot](https://t.me/reddbot) | `media-downloaders` | Get Reddit Posts.
-
-An open source project by @thedevs |
-| **tube_mp3_bot** | [@tube_mp3_bot](https://t.me/tube_mp3_bot) | `music-audio` | If you have Telegram, you can contact @tube_mp3_bot right away. |
-| **Al-Quran** | [@alquran_tamilbot](https://t.me/alquran_tamilbot) | `productivity-utilities` | You can contact @alquran_tamilbot right away. |
-| **NSFW helper** | [@nsfw_help_bot](https://t.me/nsfw_help_bot) | `privacy-security` | Detects the likelihood that an image contains nudity and should be considered NSFW. |
-| **Quote Bot** | [@bookquotebot](https://t.me/bookquotebot) | `productivity-utilities` | Quote Bot sends you daily quotes from famous books 📚 |
-| **YouTube downloader** | [@utubebot_2_bot](https://t.me/utubebot_2_bot) | `media-downloaders` | . |
-| **YandexDisk Bot** | [@ya_disk_bot](https://t.me/ya_disk_bot) | `cloud-torrent` | Work with Yandex.Disk. Currently disabled. See more - https://github.com/srgykuz/yandex-disk-telegram-bot#readme |
+News: https://t.me/joinchat/AAAAAFH1cFT17gx8HrF4Tg |
+| **Mini Bookmark list** | [@mblistbot](https://t.me/mblistbot) | `productivity-utilities` | Maintain short list of information valuable to you. |
+| **Emoji Captcha** | [@emojicaptchabot](https://t.me/emojicaptchabot) | `group-moderation` | Protect your group with Emoji Captcha! 🔥 |
+| **Image To Text OCR** | [@imagetotext_bot](https://t.me/imagetotext_bot) | `productivity-utilities` | https://www.buymeacoffee.com/raingart |
+| **allen_test_papers_robot** | [@allen_test_papers_robot](https://t.me/allen_test_papers_robot) | `productivity-utilities` | If you have Telegram, you can contact @allen_test_papers_robot right away. |
+| **Diario Scuola  Bot** | [@diarioscuola_bot](https://t.me/diarioscuola_bot) | `search-reference` | News Channel: @DiarioScuola |
+| **Anon Files** | [@anonfileuploaderbot](https://t.me/anonfileuploaderbot) | `media-downloaders` | You can contact @anonfileuploaderbot right away. |
+| **BOTLIST** | [@converterkkdbot](https://t.me/converterkkdbot) | `file-converters` | You can view and join @converterkkdbot right away. |
+| **ImgurBot** | [@imgurbot_bot](https://t.me/imgurbot_bot) | `productivity-utilities` | Imgur.com is an American online image sharing community and image host founded by Alan Schaaf in 2009. |

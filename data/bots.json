@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Useful Telegram Bots",
     "description": "Curated collection of the most useful, active, and verified Telegram bots.",
-    "total_bots": 421,
+    "total_bots": 431,
     "total_categories": 18,
     "updated_at": "Auto-Discovered & Verified",
     "version": "2.0.0"
@@ -264,6 +264,24 @@
           "name": "Office Converter",
           "handle": "docconverterbot",
           "desc": "Channel https://t.me/pdfconvchannel\nSupported files:\n🔸.doc, .docx, .odt, .txt .xls .xlsx, .ods, .csv, .ppt, .pptx",
+          "tags": [
+            "File",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Time Zone Converter  Date Helper  Prayer Times",
+          "handle": "whenisitbot",
+          "desc": "Write /when fri 20:00 Berlin in a group and every member sees that moment in their own time zone.",
+          "tags": [
+            "File",
+            "Verified"
+          ]
+        },
+        {
+          "name": "BOTLIST",
+          "handle": "converterkkdbot",
+          "desc": "You can view and join @converterkkdbot right away.",
           "tags": [
             "File",
             "Verified"
@@ -673,6 +691,15 @@
           "name": "YouTube downloader",
           "handle": "utubebot_2_bot",
           "desc": ".",
+          "tags": [
+            "Media",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Anon Files",
+          "handle": "anonfileuploaderbot",
+          "desc": "You can contact @anonfileuploaderbot right away.",
           "tags": [
             "Media",
             "Verified"
@@ -1632,6 +1659,15 @@
           "name": "mwk_autofilterbot",
           "handle": "mwk_autofilterbot",
           "desc": "If you have Telegram, you can contact @mwk_autofilterbot right away.",
+          "tags": [
+            "Group",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Emoji Captcha",
+          "handle": "emojicaptchabot",
+          "desc": "Protect your group with Emoji Captcha! 🔥",
           "tags": [
             "Group",
             "Verified"
@@ -3210,6 +3246,42 @@
             "Productivity",
             "Verified"
           ]
+        },
+        {
+          "name": "Mini Bookmark list",
+          "handle": "mblistbot",
+          "desc": "Maintain short list of information valuable to you.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Image To Text OCR",
+          "handle": "imagetotext_bot",
+          "desc": "https://www.buymeacoffee.com/raingart",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "allen_test_papers_robot",
+          "handle": "allen_test_papers_robot",
+          "desc": "If you have Telegram, you can contact @allen_test_papers_robot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "ImgurBot",
+          "handle": "imgurbot_bot",
+          "desc": "Imgur.com is an American online image sharing community and image host founded by Alan Schaaf in 2009.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
         }
       ]
     },
@@ -3527,6 +3599,24 @@
           "name": "Comments User  Bot",
           "handle": "commentsuserbot",
           "desc": "Enable comments 💬 at telegram channels\n\nNews @CommentsUser\n\nManual telegra.ph/CommentsUser-en-03-20\n\nBy @denisx 🎃",
+          "tags": [
+            "Search",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Weathery",
+          "handle": "weathery_robot",
+          "desc": "⚡️ Forecasts for every city on the globe. \n\nNews: https://t.me/joinchat/AAAAAFH1cFT17gx8HrF4Tg",
+          "tags": [
+            "Search",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Diario Scuola  Bot",
+          "handle": "diarioscuola_bot",
+          "desc": "News Channel: @DiarioScuola",
           "tags": [
             "Search",
             "Verified"
