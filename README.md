@@ -2,7 +2,7 @@
 
 A curated, verified, and high-performance collection of the most useful Telegram bots to supercharge your messaging workflow.
 
-[![Bots Catalog](https://img.shields.io/badge/Bots-431%2B%20Verified-2ea44f?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BotFather)
+[![Bots Catalog](https://img.shields.io/badge/Bots-432%2B%20Verified-2ea44f?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BotFather)
 &nbsp;[![Status](https://img.shields.io/badge/Liveness-100%25%20Active-brightgreen?style=for-the-badge&logo=githubactions&logoColor=white)](#automated-health-checker)
 &nbsp;[![Awesome](https://img.shields.io/badge/Awesome-Yes-FF69B4?style=for-the-badge&logo=awesome-lists)](https://github.com/sindresorhus/awesome)
 &nbsp;[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-blueviolet?style=for-the-badge)](CONTRIBUTING.md)
@@ -30,7 +30,7 @@ Welcome to the ultimate directory of Telegram bots! Every single bot in this rep
 - [🛡️ Privacy, Security & Disposable Email](#privacy-security-disposable-email) `(5)`
 - [👥 Group Moderation & Administration](#group-moderation-administration) `(14)`
 - [💻 Developers & DevOps Tools](#developers-devops-tools) `(13)`
-- [📚 Productivity, Reminders & Everyday Tools](#productivity-reminders-everyday-tools) `(30)`
+- [📚 Productivity, Reminders & Everyday Tools](#productivity-reminders-everyday-tools) `(31)`
 - [🎮 Games & Party](#games-party) `(3)`
 - [🔍 Search, Dictionaries & Reference](#search-dictionaries-reference) `(21)`
 - [🌐 Translation & Language Learning](#translation-language-learning) `(9)`
@@ -386,6 +386,8 @@ A hand-picked shortlist of battle-tested, high-utility bots recommended for ever
   Forward and customize RSS feed posts directly into Telegram channels.
 - **[@AirTrack_Bot](https://t.me/AirTrack_Bot)** — **AirTrack** &nbsp; `Travel` `Flights` `Price Tracker`  
   Flight search and price tracking engine: monitor airfares and receive instant alerts when prices drop.
+- **[@PuntiFurbiBot](https://t.me/PuntiFurbiBot)** — **Punti Furbi** &nbsp; `Travel` `Flights` `Price Tracker` `Italian`  
+  Search flights in euros in Italian and set fare alerts for a one-way route and date. Share a route so travel companions can choose their own dates.
 - **[@TheQRbot](https://t.me/TheQRbot)** — **The QR Bot** &nbsp; `QR Code` `Scanner` `Generator`  
   Fast QR code scanner and generator: create QR codes from text, Wi-Fi info, or URLs; scan photos to extract QR content.
 - **[@QRQRbot](https://t.me/QRQRbot)** — **QRQR Bot** &nbsp; `QR Code` `Generator`  
