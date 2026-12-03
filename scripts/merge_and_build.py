@@ -885,6 +885,12 @@ CATALOG = [
                 "tags": ["Travel", "Flights", "Price Tracker"]
             },
             {
+                "name": "Punti Furbi",
+                "handle": "PuntiFurbiBot",
+                "desc": "Search flights in euros in Italian and set fare alerts for a one-way route and date. Share a route so travel companions can choose their own dates.",
+                "tags": ["Travel", "Flights", "Price Tracker", "Italian"]
+            },
+            {
                 "name": "The QR Bot",
                 "handle": "TheQRbot",
                 "desc": "Fast QR code scanner and generator: create QR codes from text, Wi-Fi info, or URLs; scan photos to extract QR content.",
