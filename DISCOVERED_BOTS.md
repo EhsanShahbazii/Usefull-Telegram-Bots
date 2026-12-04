@@ -4,15 +4,20 @@
 
 | Bot Name | Handle | Category | Description |
 | --- | --- | --- | --- |
-| **Time Zone Converter  Date Helper  Prayer Times** | [@whenisitbot](https://t.me/whenisitbot) | `file-converters` | Write /when fri 20:00 Berlin in a group and every member sees that moment in their own time zone. |
-| **Weathery** | [@weathery_robot](https://t.me/weathery_robot) | `search-reference` | ⚡️ Forecasts for every city on the globe. 
+| **redken** | [@redken_bot](https://t.me/redken_bot) | `productivity-utilities` | Status on @redkennews
 
-News: https://t.me/joinchat/AAAAAFH1cFT17gx8HrF4Tg |
-| **Mini Bookmark list** | [@mblistbot](https://t.me/mblistbot) | `productivity-utilities` | Maintain short list of information valuable to you. |
-| **Emoji Captcha** | [@emojicaptchabot](https://t.me/emojicaptchabot) | `group-moderation` | Protect your group with Emoji Captcha! 🔥 |
-| **Image To Text OCR** | [@imagetotext_bot](https://t.me/imagetotext_bot) | `productivity-utilities` | https://www.buymeacoffee.com/raingart |
-| **allen_test_papers_robot** | [@allen_test_papers_robot](https://t.me/allen_test_papers_robot) | `productivity-utilities` | If you have Telegram, you can contact @allen_test_papers_robot right away. |
-| **Diario Scuola  Bot** | [@diarioscuola_bot](https://t.me/diarioscuola_bot) | `search-reference` | News Channel: @DiarioScuola |
-| **Anon Files** | [@anonfileuploaderbot](https://t.me/anonfileuploaderbot) | `media-downloaders` | You can contact @anonfileuploaderbot right away. |
-| **BOTLIST** | [@converterkkdbot](https://t.me/converterkkdbot) | `file-converters` | You can view and join @converterkkdbot right away. |
-| **ImgurBot** | [@imgurbot_bot](https://t.me/imgurbot_bot) | `productivity-utilities` | Imgur.com is an American online image sharing community and image host founded by Alan Schaaf in 2009. |
+Controls: karma, feeds, comics, etc. Docs on http://bit.ly/2PTmbJ1 |
+| **Kairo39s Son** | [@hiatuscbot](https://t.me/hiatuscbot) | `developers-devops` | I tried my best, here's the repo: https://github.com/HiHelloIII/Kairokangedbot |
+| **dooxbot** | [@dooxbot](https://t.me/dooxbot) | `music-audio` | 👌 All in one: URL and like buttons, HTML, captions, audio sampling and voice.
+
+🚑 Support: @qlq_contact |
+| **Group** | [@groupanonymousbot](https://t.me/groupanonymousbot) | `group-moderation` | This user is an anonymous admin in this group. Update your app to version 7.1+ to use this feature. |
+| **Mizuhara** | [@chizurumanagementbot](https://t.me/chizurumanagementbot) | `productivity-utilities` | I'm an group management bot.. add me to your group to use me. For any support - @chizurusupport
+~ @Animes_nation |
+| **HidEgo** | [@hidegobot](https://t.me/hidegobot) | `productivity-utilities` | You can contact @hidegobot right away. |
+| **URL Shortener** | [@chotaurlbot](https://t.me/chotaurlbot) | `productivity-utilities` | Short Url Generator Autobot
+
+Made By @Benmeer |
+| **Zlibrary** | [@thezlib_bot](https://t.me/thezlib_bot) | `productivity-utilities` | You can contact @thezlib_bot right away. |
+| **BOTLIST** | [@gibtimebot](https://t.me/gibtimebot) | `productivity-utilities` | You can view and join @gibtimebot right away. |
+| **Gitlab** | [@gitlab_bot](https://t.me/gitlab_bot) | `cloud-torrent` | Receive notifications from Gitlab(cloud and hosted version) and response to them quickly! |

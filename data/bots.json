@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Useful Telegram Bots",
     "description": "Curated collection of the most useful, active, and verified Telegram bots.",
-    "total_bots": 431,
+    "total_bots": 441,
     "total_categories": 18,
     "updated_at": "Auto-Discovered & Verified",
     "version": "2.0.0"
@@ -1041,6 +1041,15 @@
             "Music",
             "Verified"
           ]
+        },
+        {
+          "name": "dooxbot",
+          "handle": "dooxbot",
+          "desc": "👌 All in one: URL and like buttons, HTML, captions, audio sampling and voice.\n\n🚑 Support: @qlq_contact",
+          "tags": [
+            "Music",
+            "Verified"
+          ]
         }
       ]
     },
@@ -1240,6 +1249,15 @@
           "name": "YandexDisk Bot",
           "handle": "ya_disk_bot",
           "desc": "Work with Yandex.Disk. Currently disabled. See more - https://github.com/srgykuz/yandex-disk-telegram-bot#readme",
+          "tags": [
+            "Cloud",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Gitlab",
+          "handle": "gitlab_bot",
+          "desc": "Receive notifications from Gitlab(cloud and hosted version) and response to them quickly!",
           "tags": [
             "Cloud",
             "Verified"
@@ -1672,6 +1690,15 @@
             "Group",
             "Verified"
           ]
+        },
+        {
+          "name": "Group",
+          "handle": "groupanonymousbot",
+          "desc": "This user is an anonymous admin in this group. Update your app to version 7.1+ to use this feature.",
+          "tags": [
+            "Group",
+            "Verified"
+          ]
         }
       ]
     },
@@ -1874,6 +1901,15 @@
           "name": "QuickCloneBot  No-Code File Store Bot Builder33",
           "handle": "quickclonebot",
           "desc": "🚀 Build your file store bot for FREE, no coding needed! One bot per user,  🆓 Forever, with a small ad in messages. 🎉",
+          "tags": [
+            "Developers",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Kairo39s Son",
+          "handle": "hiatuscbot",
+          "desc": "I tried my best, here's the repo: https://github.com/HiHelloIII/Kairokangedbot",
           "tags": [
             "Developers",
             "Verified"
@@ -3278,6 +3314,60 @@
           "name": "ImgurBot",
           "handle": "imgurbot_bot",
           "desc": "Imgur.com is an American online image sharing community and image host founded by Alan Schaaf in 2009.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "redken",
+          "handle": "redken_bot",
+          "desc": "Status on @redkennews\n\nControls: karma, feeds, comics, etc. Docs on http://bit.ly/2PTmbJ1",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Mizuhara",
+          "handle": "chizurumanagementbot",
+          "desc": "I'm an group management bot.. add me to your group to use me. For any support - @chizurusupport\n~ @Animes_nation",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "HidEgo",
+          "handle": "hidegobot",
+          "desc": "You can contact @hidegobot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "URL Shortener",
+          "handle": "chotaurlbot",
+          "desc": "Short Url Generator Autobot\n\nMade By @Benmeer",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Zlibrary",
+          "handle": "thezlib_bot",
+          "desc": "You can contact @thezlib_bot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "BOTLIST",
+          "handle": "gibtimebot",
+          "desc": "You can view and join @gibtimebot right away.",
           "tags": [
             "Productivity",
             "Verified"
