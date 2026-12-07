@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Useful Telegram Bots",
     "description": "Curated collection of the most useful, active, and verified Telegram bots.",
-    "total_bots": 441,
+    "total_bots": 451,
     "total_categories": 18,
     "updated_at": "Auto-Discovered & Verified",
     "version": "2.0.0"
@@ -1699,6 +1699,42 @@
             "Group",
             "Verified"
           ]
+        },
+        {
+          "name": "Polițist",
+          "handle": "politistbot",
+          "desc": "A powerful all-in-one administration bot for groups. With love from Transylvania! 🧛🏻‍♂️",
+          "tags": [
+            "Group",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Robomiz",
+          "handle": "robomizbot",
+          "desc": "🤖 Robomiz, the professional assistant bot for admins💥\n\n❤️ Manage diffrent!\n\n📢 Subscribe channel:\n@robomizChannel",
+          "tags": [
+            "Group",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Calsi Bot  CalsiBotDev",
+          "handle": "calsibot",
+          "desc": "A general-purpose bot for your groups, from /roll and /hug, to /fish and /kys.\n\nJoin @CalsiBotDev to learn more.",
+          "tags": [
+            "Group",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Grey Wolf Executrix",
+          "handle": "executrixbot",
+          "desc": "This is the official group administration bot by @GreyWolfDev.\tSupport: @greywolfsupport.",
+          "tags": [
+            "Group",
+            "Verified"
+          ]
         }
       ]
     },
@@ -3372,6 +3408,33 @@
             "Productivity",
             "Verified"
           ]
+        },
+        {
+          "name": "Account Created Date",
+          "handle": "accountcreatedbot",
+          "desc": "Get Telegram account information and estimated creation dates using various methods.\n\nUpdates: @kastaid",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "MLB HR Bot",
+          "handle": "mlbhrbot",
+          "desc": "You can contact @mlbhrbot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Check Nickname",
+          "handle": "checknicknamebot",
+          "desc": ".",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
         }
       ]
     },
@@ -3707,6 +3770,33 @@
           "name": "Diario Scuola  Bot",
           "handle": "diarioscuola_bot",
           "desc": "News Channel: @DiarioScuola",
+          "tags": [
+            "Search",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Reverse Image Search",
+          "handle": "lcxrvsimgsrch_bot",
+          "desc": "Search image source using Google, Bing, Yandex, ImgOps, etc.",
+          "tags": [
+            "Search",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Google Web Search",
+          "handle": "gwebbot",
+          "desc": "Contact: @RakanChat\nOther bots: @Projectbots",
+          "tags": [
+            "Search",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Finance News",
+          "handle": "financenewshebbot",
+          "desc": "חדשות פיננסים מכל העולם בעברית פשוטה: מניות, קריפטו, ריבית, סחורות ועוד. עם הסבר מה זה אומר לשוק 📊",
           "tags": [
             "Search",
             "Verified"

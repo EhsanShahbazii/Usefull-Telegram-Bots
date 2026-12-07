@@ -1,11 +1,11 @@
 # 📊 Telegram Bots Health Report
 
-*Generated on: 2026-12-04 13:06:46 UTC*
+*Generated on: 2026-12-07 06:32:40 UTC*
 
 ## 📈 Summary
-- **Total Checked**: 441
-- **🟢 Active Bots**: 434 (98.4%)
-- **⚠️ Channels/Users**: 6 (1.4%)
+- **Total Checked**: 451
+- **🟢 Active Bots**: 444 (98.4%)
+- **⚠️ Channels/Users**: 6 (1.3%)
 - **🔴 Dead / Unavailable**: 1 (0.2%)
 
 ## 🔴 Inactive or Dead Handles (Need Attention/Pruning)
