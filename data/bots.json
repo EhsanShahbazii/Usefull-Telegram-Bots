@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Useful Telegram Bots",
     "description": "Curated collection of the most useful, active, and verified Telegram bots.",
-    "total_bots": 451,
+    "total_bots": 461,
     "total_categories": 18,
     "updated_at": "Auto-Discovered & Verified",
     "version": "2.0.0"
@@ -3435,6 +3435,69 @@
             "Productivity",
             "Verified"
           ]
+        },
+        {
+          "name": "grouptranslator_bot",
+          "handle": "grouptranslator_bot",
+          "desc": "Now at: @TgTranslatorBot",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Smokey  Air Quality Bot",
+          "handle": "smokey_bot",
+          "desc": "Real-time worldwide air pollution data at your fingertips\t\tFollow @s_bfeedack for updates!",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "NaradaFakeBuster",
+          "handle": "naradafakebuster_bot",
+          "desc": "You can contact @naradafakebuster_bot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "MaxWell Games",
+          "handle": "maxwellgamesbot",
+          "desc": "...casual games made just as a hobby.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "El Profesor Oak",
+          "handle": "profesoroak_bot",
+          "desc": "You can contact @profesoroak_bot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "CaptainPost  Autoposting  Автопостинг в Telegram",
+          "handle": "captainpost_bot",
+          "desc": "Поддержка / Support @CaptainPost_support_bot",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Google It",
+          "handle": "google_itbot",
+          "desc": "Google Search Inline Bot for searching Web/Image/Videos and sharing.\t\tSubscribe to our news feed: @Google_itBot_feed",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
         }
       ]
     },
@@ -3797,6 +3860,33 @@
           "name": "Finance News",
           "handle": "financenewshebbot",
           "desc": "חדשות פיננסים מכל העולם בעברית פשוטה: מניות, קריפטו, ריבית, סחורות ועוד. עם הסבר מה זה אומר לשוק 📊",
+          "tags": [
+            "Search",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Squelch Crypto Whale Alerts",
+          "handle": "squelchalertsbot",
+          "desc": "Crypto alerts in Telegram + web: whales, early news, scam checks, Hyperliquid liquidation alerts. squelchalerts.com",
+          "tags": [
+            "Search",
+            "Verified"
+          ]
+        },
+        {
+          "name": "OpenFiles",
+          "handle": "openfilesbot",
+          "desc": "The ultimative Bot to search through the @OpenFilesX archive.",
+          "tags": [
+            "Search",
+            "Verified"
+          ]
+        },
+        {
+          "name": "EMOJI ART",
+          "handle": "emojimagicbot",
+          "desc": "😊 THIS BOT CREATE MAGIC EMOJI MESSAGES  😊",
           "tags": [
             "Search",
             "Verified"

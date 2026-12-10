@@ -4,23 +4,13 @@
 
 | Bot Name | Handle | Category | Description |
 | --- | --- | --- | --- |
-| **Account Created Date** | [@accountcreatedbot](https://t.me/accountcreatedbot) | `productivity-utilities` | Get Telegram account information and estimated creation dates using various methods.
-
-Updates: @kastaid |
-| **Reverse Image Search** | [@lcxrvsimgsrch_bot](https://t.me/lcxrvsimgsrch_bot) | `search-reference` | Search image source using Google, Bing, Yandex, ImgOps, etc. |
-| **Polițist** | [@politistbot](https://t.me/politistbot) | `group-moderation` | A powerful all-in-one administration bot for groups. With love from Transylvania! 🧛🏻‍♂️ |
-| **Google Web Search** | [@gwebbot](https://t.me/gwebbot) | `search-reference` | Contact: @RakanChat
-Other bots: @Projectbots |
-| **MLB HR Bot** | [@mlbhrbot](https://t.me/mlbhrbot) | `productivity-utilities` | You can contact @mlbhrbot right away. |
-| **Robomiz** | [@robomizbot](https://t.me/robomizbot) | `group-moderation` | 🤖 Robomiz, the professional assistant bot for admins💥
-
-❤️ Manage diffrent!
-
-📢 Subscribe channel:
-@robomizChannel |
-| **Calsi Bot  CalsiBotDev** | [@calsibot](https://t.me/calsibot) | `group-moderation` | A general-purpose bot for your groups, from /roll and /hug, to /fish and /kys.
-
-Join @CalsiBotDev to learn more. |
-| **Check Nickname** | [@checknicknamebot](https://t.me/checknicknamebot) | `productivity-utilities` | . |
-| **Grey Wolf Executrix** | [@executrixbot](https://t.me/executrixbot) | `group-moderation` | This is the official group administration bot by @GreyWolfDev.	Support: @greywolfsupport. |
-| **Finance News** | [@financenewshebbot](https://t.me/financenewshebbot) | `search-reference` | חדשות פיננסים מכל העולם בעברית פשוטה: מניות, קריפטו, ריבית, סחורות ועוד. עם הסבר מה זה אומר לשוק 📊 |
+| **grouptranslator_bot** | [@grouptranslator_bot](https://t.me/grouptranslator_bot) | `productivity-utilities` | Now at: @TgTranslatorBot |
+| **Smokey  Air Quality Bot** | [@smokey_bot](https://t.me/smokey_bot) | `productivity-utilities` | Real-time worldwide air pollution data at your fingertips		Follow @s_bfeedack for updates! |
+| **NaradaFakeBuster** | [@naradafakebuster_bot](https://t.me/naradafakebuster_bot) | `productivity-utilities` | You can contact @naradafakebuster_bot right away. |
+| **Squelch Crypto Whale Alerts** | [@squelchalertsbot](https://t.me/squelchalertsbot) | `search-reference` | Crypto alerts in Telegram + web: whales, early news, scam checks, Hyperliquid liquidation alerts. squelchalerts.com |
+| **OpenFiles** | [@openfilesbot](https://t.me/openfilesbot) | `search-reference` | The ultimative Bot to search through the @OpenFilesX archive. |
+| **MaxWell Games** | [@maxwellgamesbot](https://t.me/maxwellgamesbot) | `productivity-utilities` | ...casual games made just as a hobby. |
+| **El Profesor Oak** | [@profesoroak_bot](https://t.me/profesoroak_bot) | `productivity-utilities` | You can contact @profesoroak_bot right away. |
+| **EMOJI ART** | [@emojimagicbot](https://t.me/emojimagicbot) | `search-reference` | 😊 THIS BOT CREATE MAGIC EMOJI MESSAGES  😊 |
+| **CaptainPost  Autoposting  Автопостинг в Telegram** | [@captainpost_bot](https://t.me/captainpost_bot) | `productivity-utilities` | Поддержка / Support @CaptainPost_support_bot |
+| **Google It** | [@google_itbot](https://t.me/google_itbot) | `productivity-utilities` | Google Search Inline Bot for searching Web/Image/Videos and sharing.		Subscribe to our news feed: @Google_itBot_feed |
