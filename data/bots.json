@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Useful Telegram Bots",
     "description": "Curated collection of the most useful, active, and verified Telegram bots.",
-    "total_bots": 461,
+    "total_bots": 471,
     "total_categories": 18,
     "updated_at": "Auto-Discovered & Verified",
     "version": "2.0.0"
@@ -282,6 +282,15 @@
           "name": "BOTLIST",
           "handle": "converterkkdbot",
           "desc": "You can view and join @converterkkdbot right away.",
+          "tags": [
+            "File",
+            "Verified"
+          ]
+        },
+        {
+          "name": "InLaTeXbot",
+          "handle": "inlatexbot",
+          "desc": "InLaTeXbot converts LaTeX to images. Type @inlatexbot to start in inline mode or just directly send him your code!",
           "tags": [
             "File",
             "Verified"
@@ -700,6 +709,33 @@
           "name": "Anon Files",
           "handle": "anonfileuploaderbot",
           "desc": "You can contact @anonfileuploaderbot right away.",
+          "tags": [
+            "Media",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Media Uploader Bot",
+          "handle": "mediauploader_bot",
+          "desc": "Простой, анонимный способ обмена изображениями, GIF и видео с помощью платформы Telegraph.",
+          "tags": [
+            "Media",
+            "Verified"
+          ]
+        },
+        {
+          "name": "DoneLoad",
+          "handle": "doneloadbot",
+          "desc": "Instagram & YouTube Downloader.",
+          "tags": [
+            "Media",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Catbox Uploader Bot v23",
+          "handle": "catboxuploaderbot",
+          "desc": "将文件上传至 Catbox 或 Litterbox。\n\n源码 / Source code:\nhttps://github.com/AnotiaWang/TG_Catbox_Uploader\n\n频道 / Channel: @atabots",
           "tags": [
             "Media",
             "Verified"
@@ -3494,6 +3530,60 @@
           "name": "Google It",
           "handle": "google_itbot",
           "desc": "Google Search Inline Bot for searching Web/Image/Videos and sharing.\t\tSubscribe to our news feed: @Google_itBot_feed",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "INudge",
+          "handle": "mynudgebot",
+          "desc": "You can contact @mynudgebot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Trello Bot",
+          "handle": "mytrello_bot",
+          "desc": "The true Cinderello of Trello, just don't feed me after midnight.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Telegram Chess Bot",
+          "handle": "tgchessbot",
+          "desc": "A bot that allows you to play chess with friends!",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Bot Official WMO WorkFromBali",
+          "handle": "wmoofficialbot",
+          "desc": "Hey! I'm WMO Official Bot!\n• I can do anything Just / start me and see\nA Bot By @UpdateBots1",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "docHostBot",
+          "handle": "dochost_bot",
+          "desc": "Turn text, forwarded messages, Markdown, and HTML into a clean public link instantly. No sign-up required.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "RemoveETHAddressBot",
+          "handle": "removeethaddressbot",
+          "desc": "I remove ETH addresses. More handy bots: https://telegrambotcollection.glitch.me/",
           "tags": [
             "Productivity",
             "Verified"
