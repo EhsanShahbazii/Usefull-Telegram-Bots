@@ -1447,6 +1447,12 @@ CATALOG = [
                 "handle": "ShopBot",
                 "desc": "Official Telegram payments test bot demonstrating in-app checkout and digital receipts.",
                 "tags": ["Payments", "Demo", "Official"]
+            },
+            {
+                "name": "AutoCat AI",
+                "handle": "autocat_sol_ai_bot",
+                "desc": "Free Solana token check: send a mint address for price, liquidity, mint and freeze authority, the top holders' share of supply and the RugCheck flag. No wallet or sign-up.",
+                "tags": ["Solana", "Token", "RugCheck", "Prices"]
             }
         ]
     },
