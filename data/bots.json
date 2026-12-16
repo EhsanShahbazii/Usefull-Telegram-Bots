@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Useful Telegram Bots",
     "description": "Curated collection of the most useful, active, and verified Telegram bots.",
-    "total_bots": 471,
+    "total_bots": 481,
     "total_categories": 18,
     "updated_at": "Auto-Discovered & Verified",
     "version": "2.0.0"
@@ -740,6 +740,15 @@
             "Media",
             "Verified"
           ]
+        },
+        {
+          "name": "Video Downloader  Скачать видео",
+          "handle": "flowgrab_bot",
+          "desc": "Download videos from TikTok, YouTube, Instagram, Pinterest, X. Video, MP3 or text… · flowdoski.com/video-downloader.html",
+          "tags": [
+            "Media",
+            "Verified"
+          ]
         }
       ]
     },
@@ -1082,6 +1091,15 @@
           "name": "dooxbot",
           "handle": "dooxbot",
           "desc": "👌 All in one: URL and like buttons, HTML, captions, audio sampling and voice.\n\n🚑 Support: @qlq_contact",
+          "tags": [
+            "Music",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Music Tag Editor",
+          "handle": "musictageditorzbot",
+          "desc": "I can edit music tags in most simple way",
           "tags": [
             "Music",
             "Verified"
@@ -1767,6 +1785,15 @@
           "name": "Grey Wolf Executrix",
           "handle": "executrixbot",
           "desc": "This is the official group administration bot by @GreyWolfDev.\tSupport: @greywolfsupport.",
+          "tags": [
+            "Group",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Nostickers",
+          "handle": "nostickersbot",
+          "desc": "💣 Ban users that share stickers, gif or voice. Add Nostickers to a group or supergroup as administator!",
           "tags": [
             "Group",
             "Verified"
@@ -3588,6 +3615,42 @@
             "Productivity",
             "Verified"
           ]
+        },
+        {
+          "name": "Hide This Bot",
+          "handle": "hidethisbot",
+          "desc": "An open-source solution to keep your private messages hidden from prying eyes.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "ЗакупВарта  тендери й зміни",
+          "handle": "prozzoroukrainebot",
+          "desc": "Незалежний вартовий закупівель: нові тендери та важливі зміни",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Schedule Secretary",
+          "handle": "myschedulerobot",
+          "desc": "You can contact @myschedulerobot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "QuotLy",
+          "handle": "quotlybot",
+          "desc": "I'll help create a quote from the message.\nTo do this, write in response to the message /q\n\nsupport: @ly_oBot",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
         }
       ]
     },
@@ -3981,6 +4044,24 @@
             "Search",
             "Verified"
           ]
+        },
+        {
+          "name": "OpenStreetMap",
+          "handle": "osmbot",
+          "desc": "OSMbot can search in OpenStreetMap database: addresses, maps, etc. Also in inline mode. More info on @osmbot_channel",
+          "tags": [
+            "Search",
+            "Verified"
+          ]
+        },
+        {
+          "name": "RemoveKeyboardBot",
+          "handle": "removekeyboardbot",
+          "desc": "Got a nasty bot keyboard stuck in your group? Let me take care of it.\n\n👤 Kontakt: @wjclub\n📢 News: @WJClubNews",
+          "tags": [
+            "Search",
+            "Verified"
+          ]
         }
       ]
     },
@@ -4245,6 +4326,15 @@
           "name": "PixelatorBot",
           "handle": "pixelatorbot",
           "desc": "Pixelate any photo, sticker, or picture! Learn more at http://pixelatorapp.com/",
+          "tags": [
+            "Stickers",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Print Name  LogoMaker",
+          "handle": "printnamebot",
+          "desc": "You can contact @printnamebot right away.",
           "tags": [
             "Stickers",
             "Verified"

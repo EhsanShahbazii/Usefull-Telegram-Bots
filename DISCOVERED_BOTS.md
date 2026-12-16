@@ -4,20 +4,19 @@
 
 | Bot Name | Handle | Category | Description |
 | --- | --- | --- | --- |
-| **InLaTeXbot** | [@inlatexbot](https://t.me/inlatexbot) | `file-converters` | InLaTeXbot converts LaTeX to images. Type @inlatexbot to start in inline mode or just directly send him your code! |
-| **Media Uploader Bot** | [@mediauploader_bot](https://t.me/mediauploader_bot) | `media-downloaders` | Простой, анонимный способ обмена изображениями, GIF и видео с помощью платформы Telegraph. |
-| **INudge** | [@mynudgebot](https://t.me/mynudgebot) | `productivity-utilities` | You can contact @mynudgebot right away. |
-| **Trello Bot** | [@mytrello_bot](https://t.me/mytrello_bot) | `productivity-utilities` | The true Cinderello of Trello, just don't feed me after midnight. |
-| **Telegram Chess Bot** | [@tgchessbot](https://t.me/tgchessbot) | `productivity-utilities` | A bot that allows you to play chess with friends! |
-| **DoneLoad** | [@doneloadbot](https://t.me/doneloadbot) | `media-downloaders` | Instagram & YouTube Downloader. |
-| **Bot Official WMO WorkFromBali** | [@wmoofficialbot](https://t.me/wmoofficialbot) | `productivity-utilities` | Hey! I'm WMO Official Bot!
-• I can do anything Just / start me and see
-A Bot By @UpdateBots1 |
-| **Catbox Uploader Bot v23** | [@catboxuploaderbot](https://t.me/catboxuploaderbot) | `media-downloaders` | 将文件上传至 Catbox 或 Litterbox。
+| **Hide This Bot** | [@hidethisbot](https://t.me/hidethisbot) | `productivity-utilities` | An open-source solution to keep your private messages hidden from prying eyes. |
+| **ЗакупВарта  тендери й зміни** | [@prozzoroukrainebot](https://t.me/prozzoroukrainebot) | `productivity-utilities` | Незалежний вартовий закупівель: нові тендери та важливі зміни |
+| **Nostickers** | [@nostickersbot](https://t.me/nostickersbot) | `group-moderation` | 💣 Ban users that share stickers, gif or voice. Add Nostickers to a group or supergroup as administator! |
+| **OpenStreetMap** | [@osmbot](https://t.me/osmbot) | `search-reference` | OSMbot can search in OpenStreetMap database: addresses, maps, etc. Also in inline mode. More info on @osmbot_channel |
+| **Schedule Secretary** | [@myschedulerobot](https://t.me/myschedulerobot) | `productivity-utilities` | You can contact @myschedulerobot right away. |
+| **Print Name  LogoMaker** | [@printnamebot](https://t.me/printnamebot) | `stickers-themes` | You can contact @printnamebot right away. |
+| **Music Tag Editor** | [@musictageditorzbot](https://t.me/musictageditorzbot) | `music-audio` | I can edit music tags in most simple way |
+| **RemoveKeyboardBot** | [@removekeyboardbot](https://t.me/removekeyboardbot) | `search-reference` | Got a nasty bot keyboard stuck in your group? Let me take care of it.
 
-源码 / Source code:
-https://github.com/AnotiaWang/TG_Catbox_Uploader
+👤 Kontakt: @wjclub
+📢 News: @WJClubNews |
+| **Video Downloader  Скачать видео** | [@flowgrab_bot](https://t.me/flowgrab_bot) | `media-downloaders` | Download videos from TikTok, YouTube, Instagram, Pinterest, X. Video, MP3 or text… · flowdoski.com/video-downloader.html |
+| **QuotLy** | [@quotlybot](https://t.me/quotlybot) | `productivity-utilities` | I'll help create a quote from the message.
+To do this, write in response to the message /q
 
-频道 / Channel: @atabots |
-| **docHostBot** | [@dochost_bot](https://t.me/dochost_bot) | `productivity-utilities` | Turn text, forwarded messages, Markdown, and HTML into a clean public link instantly. No sign-up required. |
-| **RemoveETHAddressBot** | [@removeethaddressbot](https://t.me/removeethaddressbot) | `productivity-utilities` | I remove ETH addresses. More handy bots: https://telegrambotcollection.glitch.me/ |
+support: @ly_oBot |
