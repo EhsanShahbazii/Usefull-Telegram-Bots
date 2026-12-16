@@ -2,7 +2,7 @@
 
 A curated, verified, and high-performance collection of the most useful Telegram bots to supercharge your messaging workflow.
 
-[![Bots Catalog](https://img.shields.io/badge/Bots-481%2B%20Verified-2ea44f?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BotFather)
+[![Bots Catalog](https://img.shields.io/badge/Bots-482%2B%20Verified-2ea44f?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BotFather)
 &nbsp;[![Status](https://img.shields.io/badge/Liveness-100%25%20Active-brightgreen?style=for-the-badge&logo=githubactions&logoColor=white)](#automated-health-checker)
 &nbsp;[![Awesome](https://img.shields.io/badge/Awesome-Yes-FF69B4?style=for-the-badge&logo=awesome-lists)](https://github.com/sindresorhus/awesome)
 &nbsp;[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-blueviolet?style=for-the-badge)](CONTRIBUTING.md)
@@ -36,7 +36,7 @@ Welcome to the ultimate directory of Telegram bots! Every single bot in this rep
 - [🌐 Translation & Language Learning](#translation-language-learning) `(9)`
 - [🎨 Stickers, Themes & Visual Design](#stickers-themes-visual-design) `(15)`
 - [📊 Telegram User & Channel Utilities](#telegram-user-channel-utilities) `(17)`
-- [💰 Crypto, Finance & Payments](#crypto-finance-payments) `(6)`
+- [💰 Crypto, Finance & Payments](#crypto-finance-payments) `(7)`
 - [⚽ Sports & Live Event Alerts](#sports-live-event-alerts) `(2)`
 - [⭐ Featured Daily-Drivers](#featured-daily-drivers)
 - [🧪 Automated Health Checker](#automated-health-checker)
@@ -594,6 +594,8 @@ A hand-picked shortlist of battle-tested, high-utility bots recommended for ever
   Official Telegram donation bot for content creators and channel owners to accept tips.
 - **[@ShopBot](https://t.me/ShopBot)** — **ShopBot (Demo)** &nbsp; `Payments` `Demo` `Official`  
   Official Telegram payments test bot demonstrating in-app checkout and digital receipts.
+- **[@autocat_sol_ai_bot](https://t.me/autocat_sol_ai_bot)** — **AutoCat AI** &nbsp; `Solana` `Token` `RugCheck` `Prices`  
+  Free Solana token check: send a mint address for price, liquidity, mint and freeze authority, the top holders' share of supply and the RugCheck flag. No wallet or sign-up.
 
 ---
 

@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Useful Telegram Bots",
     "description": "Curated collection of the most useful, active, and verified Telegram bots.",
-    "total_bots": 481,
+    "total_bots": 482,
     "total_categories": 18,
     "updated_at": "Auto-Discovered & Verified",
     "version": "2.0.0"
@@ -4663,6 +4663,17 @@
           "tags": [
             "Crypto",
             "Verified"
+          ]
+        },
+        {
+          "name": "AutoCat AI",
+          "handle": "autocat_sol_ai_bot",
+          "desc": "Free Solana token check: send a mint address for price, liquidity, mint and freeze authority, the top holders' share of supply and the RugCheck flag. No wallet or sign-up.",
+          "tags": [
+            "Solana",
+            "Token",
+            "RugCheck",
+            "Prices"
           ]
         }
       ]
