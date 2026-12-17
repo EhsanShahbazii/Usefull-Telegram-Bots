@@ -99,6 +99,12 @@ CATALOG = [
                 "tags": ["Images", "Branding", "Watermark"]
             },
             {
+                "name": "Media Clean",
+                "handle": "AIMediaclean_bot",
+                "desc": "Removes hidden AI metadata (C2PA, XMP, IPTC, editor tags) from photos and videos before posting to Instagram or TikTok; optional blur of selected areas. Up to 50 MB, HEIC supported, phone videos are not re-encoded.",
+                "tags": ["Images", "Video", "Metadata", "Privacy"]
+            },
+            {
                 "name": "Sticker Optimizer",
                 "handle": "Stickeroptimizerbot",
                 "desc": "Optimizes and formats PNG/WEBP pictures to exact Telegram sticker dimension and weight requirements.",
