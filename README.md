@@ -22,7 +22,7 @@ Welcome to the ultimate directory of Telegram bots! Every single bot in this rep
 
 - [🤖 AI, LLMs & Speech-to-Text](#ai-llms-speech-to-text) `(7)`
 - [🔄 File, Document & PDF Converters](#file-document-pdf-converters) `(6)`
-- [📥 Media, Video & Social Downloaders](#media-video-social-downloaders) `(29)`
+- [📥 Media, Video & Social Downloaders](#media-video-social-downloaders) `(30)`
 - [🎵 Music, Audio & Podcasts](#music-audio-podcasts) `(25)`
 - [🍿 Movies, TV Shows & Streaming](#movies-tv-shows-streaming) `(11)`
 - [🧲 Cloud Storage, Torrent & Web Uploader](#cloud-storage-torrent-web-uploader) `(4)`
@@ -110,6 +110,8 @@ A hand-picked shortlist of battle-tested, high-utility bots recommended for ever
   Multi-platform video downloader for YouTube, Instagram, Twitter/X, and Facebook.
 - **[@ttsavebot](https://t.me/ttsavebot)** — **TT Save Bot** &nbsp; `TikTok` `No Watermark` `HD`  
   Download TikTok videos in high definition with watermark completely removed, plus extracted audio.
+- **[@MediaCleanSave_bot](https://t.me/MediaCleanSave_bot)** — **Media Clean Save** &nbsp; `TikTok` `Instagram` `Metadata` `Privacy`  
+  Downloads TikTok and Instagram videos by link with hidden metadata (C2PA, XMP, editor tags) stripped, and sends a short report of what was removed.
 - **[@TwitterVid_Bot](https://t.me/TwitterVid_Bot)** — **Twitter (X) Video** &nbsp; `Twitter` `X` `Video` `GIF`  
   Extract and download videos and GIFs from any Twitter/X post at maximum quality.
 - **[@RedditVideoDownloadBot](https://t.me/RedditVideoDownloadBot)** — **Reddit Video Downloader** &nbsp; `Reddit` `Video` `Audio`  

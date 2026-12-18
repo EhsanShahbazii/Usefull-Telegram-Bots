@@ -137,6 +137,12 @@ CATALOG = [
                 "tags": ["TikTok", "No Watermark", "HD"]
             },
             {
+                "name": "Media Clean Save",
+                "handle": "MediaCleanSave_bot",
+                "desc": "Downloads TikTok and Instagram videos by link with hidden metadata (C2PA, XMP, editor tags) stripped, and sends a short report of what was removed.",
+                "tags": ["TikTok", "Instagram", "Metadata", "Privacy"]
+            },
+            {
                 "name": "Twitter (X) Video",
                 "handle": "TwitterVid_Bot",
                 "desc": "Extract and download videos and GIFs from any Twitter/X post at maximum quality.",
