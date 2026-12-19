@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Useful Telegram Bots",
     "description": "Curated collection of the most useful, active, and verified Telegram bots.",
-    "total_bots": 481,
+    "total_bots": 491,
     "total_categories": 18,
     "updated_at": "Auto-Discovered & Verified",
     "version": "2.0.0"
@@ -109,6 +109,15 @@
           "name": "Feed Reader",
           "handle": "feed_reader_bot",
           "desc": "Abbonati ai tuoi siti preferiti e ricevi gli ultimi aggiornamenti direttamente su Telegram!",
+          "tags": [
+            "Ai",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Unchain  ИИ без цензуры",
+          "handle": "unchain_uncensored_ai_bot",
+          "desc": "AI-чат без цензуры для текстов, видео, кода и изображений. Спрашивай что угодно, нейросеть без ограничений!",
           "tags": [
             "Ai",
             "Verified"
@@ -291,6 +300,15 @@
           "name": "InLaTeXbot",
           "handle": "inlatexbot",
           "desc": "InLaTeXbot converts LaTeX to images. Type @inlatexbot to start in inline mode or just directly send him your code!",
+          "tags": [
+            "File",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Lingvanex Translator",
+          "handle": "lingvanexbot",
+          "desc": "This bot can translate any text or words, convert text to speech, give definitions for any words.",
           "tags": [
             "File",
             "Verified"
@@ -745,6 +763,15 @@
           "name": "Video Downloader  Скачать видео",
           "handle": "flowgrab_bot",
           "desc": "Download videos from TikTok, YouTube, Instagram, Pinterest, X. Video, MP3 or text… · flowdoski.com/video-downloader.html",
+          "tags": [
+            "Media",
+            "Verified"
+          ]
+        },
+        {
+          "name": "GoFile Uploader",
+          "handle": "gofilezbot",
+          "desc": "I Can Upload Your File to GoFile.io Website With Account & Folder Support Also",
           "tags": [
             "Media",
             "Verified"
@@ -3651,6 +3678,42 @@
             "Productivity",
             "Verified"
           ]
+        },
+        {
+          "name": "Me",
+          "handle": "mereminderbot",
+          "desc": "You can contact @mereminderbot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "TrashEmail",
+          "handle": "trashemail_bot",
+          "desc": "You can contact @trashemail_bot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Wiktionary Etymology",
+          "handle": "wikimologybot",
+          "desc": "The bot explains the origin of words. Enter a word in any language and get its etymology from the English Wiktionary.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Переводчик Бот",
+          "handle": "langtransbot",
+          "desc": "Translate the text into 96 languages! Inline mode is enabled!\n\nDeveloper: @pheanordev",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
         }
       ]
     },
@@ -4062,6 +4125,15 @@
             "Search",
             "Verified"
           ]
+        },
+        {
+          "name": "Yourcast Bot  Listen podcasts",
+          "handle": "yourcastbot",
+          "desc": "The podcast bot. Search, subscribe and listen podcasts.\nChannel @yourcast_channel\nChat @yourcast_chat",
+          "tags": [
+            "Search",
+            "Verified"
+          ]
         }
       ]
     },
@@ -4339,6 +4411,15 @@
             "Stickers",
             "Verified"
           ]
+        },
+        {
+          "name": "Fontzo",
+          "handle": "fontzobot",
+          "desc": "I Can Help You To Write Messages Using Special Fonts Including In Channels.",
+          "tags": [
+            "Stickers",
+            "Verified"
+          ]
         }
       ]
     },
@@ -4554,6 +4635,15 @@
           "name": "Telegram Bot Raw",
           "handle": "rawdatabot",
           "desc": "ℹ️ Made by @SeanChannel",
+          "tags": [
+            "Telegram",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Amort Channel Bot",
+          "handle": "amortchannelbot",
+          "desc": "@apo29_it",
           "tags": [
             "Telegram",
             "Verified"

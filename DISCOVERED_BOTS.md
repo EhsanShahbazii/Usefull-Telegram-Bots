@@ -4,19 +4,17 @@
 
 | Bot Name | Handle | Category | Description |
 | --- | --- | --- | --- |
-| **Hide This Bot** | [@hidethisbot](https://t.me/hidethisbot) | `productivity-utilities` | An open-source solution to keep your private messages hidden from prying eyes. |
-| **ЗакупВарта  тендери й зміни** | [@prozzoroukrainebot](https://t.me/prozzoroukrainebot) | `productivity-utilities` | Незалежний вартовий закупівель: нові тендери та важливі зміни |
-| **Nostickers** | [@nostickersbot](https://t.me/nostickersbot) | `group-moderation` | 💣 Ban users that share stickers, gif or voice. Add Nostickers to a group or supergroup as administator! |
-| **OpenStreetMap** | [@osmbot](https://t.me/osmbot) | `search-reference` | OSMbot can search in OpenStreetMap database: addresses, maps, etc. Also in inline mode. More info on @osmbot_channel |
-| **Schedule Secretary** | [@myschedulerobot](https://t.me/myschedulerobot) | `productivity-utilities` | You can contact @myschedulerobot right away. |
-| **Print Name  LogoMaker** | [@printnamebot](https://t.me/printnamebot) | `stickers-themes` | You can contact @printnamebot right away. |
-| **Music Tag Editor** | [@musictageditorzbot](https://t.me/musictageditorzbot) | `music-audio` | I can edit music tags in most simple way |
-| **RemoveKeyboardBot** | [@removekeyboardbot](https://t.me/removekeyboardbot) | `search-reference` | Got a nasty bot keyboard stuck in your group? Let me take care of it.
+| **Amort Channel Bot** | [@amortchannelbot](https://t.me/amortchannelbot) | `telegram-utils` | @apo29_it |
+| **Lingvanex Translator** | [@lingvanexbot](https://t.me/lingvanexbot) | `file-converters` | This bot can translate any text or words, convert text to speech, give definitions for any words. |
+| **Fontzo** | [@fontzobot](https://t.me/fontzobot) | `stickers-themes` | I Can Help You To Write Messages Using Special Fonts Including In Channels. |
+| **Me** | [@mereminderbot](https://t.me/mereminderbot) | `productivity-utilities` | You can contact @mereminderbot right away. |
+| **TrashEmail** | [@trashemail_bot](https://t.me/trashemail_bot) | `productivity-utilities` | You can contact @trashemail_bot right away. |
+| **GoFile Uploader** | [@gofilezbot](https://t.me/gofilezbot) | `media-downloaders` | I Can Upload Your File to GoFile.io Website With Account & Folder Support Also |
+| **Unchain  ИИ без цензуры** | [@unchain_uncensored_ai_bot](https://t.me/unchain_uncensored_ai_bot) | `ai-assistants` | AI-чат без цензуры для текстов, видео, кода и изображений. Спрашивай что угодно, нейросеть без ограничений! |
+| **Wiktionary Etymology** | [@wikimologybot](https://t.me/wikimologybot) | `productivity-utilities` | The bot explains the origin of words. Enter a word in any language and get its etymology from the English Wiktionary. |
+| **Yourcast Bot  Listen podcasts** | [@yourcastbot](https://t.me/yourcastbot) | `search-reference` | The podcast bot. Search, subscribe and listen podcasts.
+Channel @yourcast_channel
+Chat @yourcast_chat |
+| **Переводчик Бот** | [@langtransbot](https://t.me/langtransbot) | `productivity-utilities` | Translate the text into 96 languages! Inline mode is enabled!
 
-👤 Kontakt: @wjclub
-📢 News: @WJClubNews |
-| **Video Downloader  Скачать видео** | [@flowgrab_bot](https://t.me/flowgrab_bot) | `media-downloaders` | Download videos from TikTok, YouTube, Instagram, Pinterest, X. Video, MP3 or text… · flowdoski.com/video-downloader.html |
-| **QuotLy** | [@quotlybot](https://t.me/quotlybot) | `productivity-utilities` | I'll help create a quote from the message.
-To do this, write in response to the message /q
-
-support: @ly_oBot |
+Developer: @pheanordev |
