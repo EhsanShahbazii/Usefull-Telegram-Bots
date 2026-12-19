@@ -1425,6 +1425,12 @@ CATALOG = [
                 "tags": ["DEX", "Token", "Contract", "Crypto"]
             },
             {
+                "name": "Bitpont",
+                "handle": "BitpontBot",
+                "desc": "Compare estimated output, minimum received and fees for token swaps and cross-chain transfers without connecting a wallet.",
+                "tags": ["Crypto", "Swaps", "Bridge", "Quotes"]
+            },
+            {
                 "name": "BTC Banker",
                 "handle": "BTC_Change_Bot",
                 "desc": "Reliable Bitcoin wallet, price ticker, and P2P trading bot.",

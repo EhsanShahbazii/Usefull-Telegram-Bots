@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Useful Telegram Bots",
     "description": "Curated collection of the most useful, active, and verified Telegram bots.",
-    "total_bots": 491,
+    "total_bots": 492,
     "total_categories": 18,
     "updated_at": "Auto-Discovered & Verified",
     "version": "2.0.0"
@@ -4677,6 +4677,17 @@
             "Token",
             "Contract",
             "Crypto"
+          ]
+        },
+        {
+          "name": "Bitpont",
+          "handle": "BitpontBot",
+          "desc": "Compare estimated output, minimum received and fees for token swaps and cross-chain transfers without connecting a wallet.",
+          "tags": [
+            "Crypto",
+            "Swaps",
+            "Bridge",
+            "Quotes"
           ]
         },
         {
