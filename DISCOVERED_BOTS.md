@@ -4,17 +4,15 @@
 
 | Bot Name | Handle | Category | Description |
 | --- | --- | --- | --- |
-| **Amort Channel Bot** | [@amortchannelbot](https://t.me/amortchannelbot) | `telegram-utils` | @apo29_it |
-| **Lingvanex Translator** | [@lingvanexbot](https://t.me/lingvanexbot) | `file-converters` | This bot can translate any text or words, convert text to speech, give definitions for any words. |
-| **Fontzo** | [@fontzobot](https://t.me/fontzobot) | `stickers-themes` | I Can Help You To Write Messages Using Special Fonts Including In Channels. |
-| **Me** | [@mereminderbot](https://t.me/mereminderbot) | `productivity-utilities` | You can contact @mereminderbot right away. |
-| **TrashEmail** | [@trashemail_bot](https://t.me/trashemail_bot) | `productivity-utilities` | You can contact @trashemail_bot right away. |
-| **GoFile Uploader** | [@gofilezbot](https://t.me/gofilezbot) | `media-downloaders` | I Can Upload Your File to GoFile.io Website With Account & Folder Support Also |
-| **Unchain  ИИ без цензуры** | [@unchain_uncensored_ai_bot](https://t.me/unchain_uncensored_ai_bot) | `ai-assistants` | AI-чат без цензуры для текстов, видео, кода и изображений. Спрашивай что угодно, нейросеть без ограничений! |
-| **Wiktionary Etymology** | [@wikimologybot](https://t.me/wikimologybot) | `productivity-utilities` | The bot explains the origin of words. Enter a word in any language and get its etymology from the English Wiktionary. |
-| **Yourcast Bot  Listen podcasts** | [@yourcastbot](https://t.me/yourcastbot) | `search-reference` | The podcast bot. Search, subscribe and listen podcasts.
-Channel @yourcast_channel
-Chat @yourcast_chat |
-| **Переводчик Бот** | [@langtransbot](https://t.me/langtransbot) | `productivity-utilities` | Translate the text into 96 languages! Inline mode is enabled!
-
-Developer: @pheanordev |
+| **thenexasmusic_bot** | [@thenexasmusic_bot](https://t.me/thenexasmusic_bot) | `music-audio` | If you have Telegram, you can contact @thenexasmusic_bot right away. |
+| **bookdownbot** | [@bookdownbot](https://t.me/bookdownbot) | `productivity-utilities` | If you have Telegram, you can contact @bookdownbot right away. |
+| **filetobot** | [@filetobot](https://t.me/filetobot) | `productivity-utilities` | If you have Telegram, you can contact @filetobot right away. |
+| **WAIT What Anime Is This** | [@whatanimebot](https://t.me/whatanimebot) | `search-reference` | Send me any anime screenshot or GIF, and I'll tell you the exact anime, episode, and timestamp! Powered by @trace_moe |
+| **aio_pdfbot** | [@aio_pdfbot](https://t.me/aio_pdfbot) | `file-converters` | If you have Telegram, you can contact @aio_pdfbot right away. |
+| **Markdown to HTML** | [@mdtohtmlbot](https://t.me/mdtohtmlbot) | `productivity-utilities` | You can contact @mdtohtmlbot right away. |
+| **Go to Ks_AudioExtractorBot** | [@video_to_audio_bot](https://t.me/video_to_audio_bot) | `music-audio` | Go to @Ks_AudioExtractorBot |
+| **BeefyGuard** | [@beefyguard_bot](https://t.me/beefyguard_bot) | `productivity-utilities` | Anti-scammer bot
+Follow (and/or contact) @beefyguard for updates/support/queries/bug reports/feature reqs
+Dev @ravified |
+| **ImgTxtApp by LaVioLab** | [@get_text_out_bot](https://t.me/get_text_out_bot) | `file-converters` | Extract text from images, PDF files and Instagram carousels | https://imgtxtapp.laviolab.com |
+| **幻想找磁力自助NSFW** | [@telesaucenao_bot](https://t.me/telesaucenao_bot) | `privacy-security` | You can view and join @telesaucenao_bot right away. |

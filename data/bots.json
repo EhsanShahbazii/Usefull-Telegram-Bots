@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Useful Telegram Bots",
     "description": "Curated collection of the most useful, active, and verified Telegram bots.",
-    "total_bots": 492,
+    "total_bots": 503,
     "total_categories": 18,
     "updated_at": "Auto-Discovered & Verified",
     "version": "2.0.0"
@@ -309,6 +309,24 @@
           "name": "Lingvanex Translator",
           "handle": "lingvanexbot",
           "desc": "This bot can translate any text or words, convert text to speech, give definitions for any words.",
+          "tags": [
+            "File",
+            "Verified"
+          ]
+        },
+        {
+          "name": "aio_pdfbot",
+          "handle": "aio_pdfbot",
+          "desc": "If you have Telegram, you can contact @aio_pdfbot right away.",
+          "tags": [
+            "File",
+            "Verified"
+          ]
+        },
+        {
+          "name": "ImgTxtApp by LaVioLab",
+          "handle": "get_text_out_bot",
+          "desc": "Extract text from images, PDF files and Instagram carousels | https://imgtxtapp.laviolab.com",
           "tags": [
             "File",
             "Verified"
@@ -1142,6 +1160,24 @@
             "Music",
             "Verified"
           ]
+        },
+        {
+          "name": "thenexasmusic_bot",
+          "handle": "thenexasmusic_bot",
+          "desc": "If you have Telegram, you can contact @thenexasmusic_bot right away.",
+          "tags": [
+            "Music",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Go to Ks_AudioExtractorBot",
+          "handle": "video_to_audio_bot",
+          "desc": "Go to @Ks_AudioExtractorBot",
+          "tags": [
+            "Music",
+            "Verified"
+          ]
         }
       ]
     },
@@ -1455,6 +1491,15 @@
           "name": "NSFW helper",
           "handle": "nsfw_help_bot",
           "desc": "Detects the likelihood that an image contains nudity and should be considered NSFW.",
+          "tags": [
+            "Privacy",
+            "Verified"
+          ]
+        },
+        {
+          "name": "幻想找磁力自助NSFW",
+          "handle": "telesaucenao_bot",
+          "desc": "You can view and join @telesaucenao_bot right away.",
           "tags": [
             "Privacy",
             "Verified"
@@ -3725,6 +3770,42 @@
             "Productivity",
             "Verified"
           ]
+        },
+        {
+          "name": "bookdownbot",
+          "handle": "bookdownbot",
+          "desc": "If you have Telegram, you can contact @bookdownbot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "filetobot",
+          "handle": "filetobot",
+          "desc": "If you have Telegram, you can contact @filetobot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Markdown to HTML",
+          "handle": "mdtohtmlbot",
+          "desc": "You can contact @mdtohtmlbot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "BeefyGuard",
+          "handle": "beefyguard_bot",
+          "desc": "Anti-scammer bot\nFollow (and/or contact) @beefyguard for updates/support/queries/bug reports/feature reqs\nDev @ravified",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
         }
       ]
     },
@@ -4141,6 +4222,15 @@
           "name": "Yourcast Bot  Listen podcasts",
           "handle": "yourcastbot",
           "desc": "The podcast bot. Search, subscribe and listen podcasts.\nChannel @yourcast_channel\nChat @yourcast_chat",
+          "tags": [
+            "Search",
+            "Verified"
+          ]
+        },
+        {
+          "name": "WAIT What Anime Is This",
+          "handle": "whatanimebot",
+          "desc": "Send me any anime screenshot or GIF, and I'll tell you the exact anime, episode, and timestamp! Powered by @trace_moe",
           "tags": [
             "Search",
             "Verified"
