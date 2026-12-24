@@ -813,6 +813,12 @@ CATALOG = [
                 "tags": ["Reminders", "Tasks", "Timer"]
             },
             {
+                "name": "Chat X-Ray",
+                "handle": "ChatXrayBot",
+                "desc": "Analyzes an exported WhatsApp or Telegram chat (text only): toxicity index, signs of manipulation, reply stats and who contradicts themselves, with charts. 33 languages, full access with a channel subscription.",
+                "tags": ["WhatsApp", "Chat Analysis", "Relationships"]
+            },
+            {
                 "name": "Nudge",
                 "handle": "NudgeRemindBot",
                 "desc": "Set a reminder in the chat and it goes off in your own time zone. Free to use, with an optional upgrade paid in Telegram Stars.",
