@@ -2,7 +2,7 @@
 
 A curated, verified, and high-performance collection of the most useful Telegram bots to supercharge your messaging workflow.
 
-[![Bots Catalog](https://img.shields.io/badge/Bots-503%2B%20Verified-2ea44f?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BotFather)
+[![Bots Catalog](https://img.shields.io/badge/Bots-504%2B%20Verified-2ea44f?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BotFather)
 &nbsp;[![Status](https://img.shields.io/badge/Liveness-100%25%20Active-brightgreen?style=for-the-badge&logo=githubactions&logoColor=white)](#automated-health-checker)
 &nbsp;[![Awesome](https://img.shields.io/badge/Awesome-Yes-FF69B4?style=for-the-badge&logo=awesome-lists)](https://github.com/sindresorhus/awesome)
 &nbsp;[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-blueviolet?style=for-the-badge)](CONTRIBUTING.md)
@@ -21,7 +21,7 @@ Welcome to the ultimate directory of Telegram bots! Every single bot in this rep
 ## 🧭 Table of Contents
 
 - [🤖 AI, LLMs & Speech-to-Text](#ai-llms-speech-to-text) `(7)`
-- [🔄 File, Document & PDF Converters](#file-document-pdf-converters) `(6)`
+- [🔄 File, Document & PDF Converters](#file-document-pdf-converters) `(7)`
 - [📥 Media, Video & Social Downloaders](#media-video-social-downloaders) `(30)`
 - [🎵 Music, Audio & Podcasts](#music-audio-podcasts) `(25)`
 - [🍿 Movies, TV Shows & Streaming](#movies-tv-shows-streaming) `(11)`
@@ -94,6 +94,8 @@ A hand-picked shortlist of battle-tested, high-utility bots recommended for ever
   Reduce image file sizes without sacrificing visible visual quality.
 - **[@WatermarkBot](https://t.me/WatermarkBot)** — **Watermark Bot** &nbsp; `Images` `Branding` `Watermark`  
   Add custom watermarks, logos, or brand labels to your images and photos effortlessly.
+- **[@AIMediaclean_bot](https://t.me/AIMediaclean_bot)** — **Media Clean** &nbsp; `Images` `Video` `Metadata` `Privacy`  
+  Removes hidden AI metadata (C2PA, XMP, IPTC, editor tags) from photos and videos before posting to Instagram or TikTok; optional blur of selected areas. Up to 50 MB, HEIC supported, phone videos are not re-encoded.
 - **[@Stickeroptimizerbot](https://t.me/Stickeroptimizerbot)** — **Sticker Optimizer** &nbsp; `Stickers` `Converter` `PNG` `WEBP`  
   Optimizes and formats PNG/WEBP pictures to exact Telegram sticker dimension and weight requirements.
 
