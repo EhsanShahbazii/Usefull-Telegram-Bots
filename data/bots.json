@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Useful Telegram Bots",
     "description": "Curated collection of the most useful, active, and verified Telegram bots.",
-    "total_bots": 504,
+    "total_bots": 515,
     "total_categories": 18,
     "updated_at": "Auto-Discovered & Verified",
     "version": "2.0.0"
@@ -338,6 +338,33 @@
           "name": "ImgTxtApp by LaVioLab",
           "handle": "get_text_out_bot",
           "desc": "Extract text from images, PDF files and Instagram carousels | https://imgtxtapp.laviolab.com",
+          "tags": [
+            "File",
+            "Verified"
+          ]
+        },
+        {
+          "name": "File Renamer Bot",
+          "handle": "rename_ek_bot",
+          "desc": "I Am A Simple TG File Renamer + Converter 😎.\n\nJoin @EKBOTZ_UPDATE",
+          "tags": [
+            "File",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Watermark bot wmarkme",
+          "handle": "wmarkbot",
+          "desc": "Set up watermark on photo or video https://wmark.me/ \t\tChannel: @wmark_me\tContact: @supersega",
+          "tags": [
+            "File",
+            "Verified"
+          ]
+        },
+        {
+          "name": "say what",
+          "handle": "say_what_bot",
+          "desc": "Add me to a group chat and I will convert all voice messages to text. Easy!",
           "tags": [
             "File",
             "Verified"
@@ -1397,6 +1424,15 @@
           "name": "Gitlab",
           "handle": "gitlab_bot",
           "desc": "Receive notifications from Gitlab(cloud and hosted version) and response to them quickly!",
+          "tags": [
+            "Cloud",
+            "Verified"
+          ]
+        },
+        {
+          "name": "OneDrive X",
+          "handle": "onedrivexbot",
+          "desc": "Remotely uploads files to Microsoft OneDrive\n\nChannel: @botxupdates\nGroup: @botxsupport",
           "tags": [
             "Cloud",
             "Verified"
@@ -3823,6 +3859,60 @@
           "name": "BeefyGuard",
           "handle": "beefyguard_bot",
           "desc": "Anti-scammer bot\nFollow (and/or contact) @beefyguard for updates/support/queries/bug reports/feature reqs\nDev @ravified",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "otouto",
+          "handle": "mokubot",
+          "desc": "¯\\_(ツ)_/¯",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "WhereToEat",
+          "handle": "where_to_eatbot",
+          "desc": "🍴I can find where to eat around you. Please rate us ⭐️⭐️⭐️⭐️⭐️ at https://storebot.me/bot/where_to_eatbot",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Nexa Unzipper Bot",
+          "handle": "nexaunzipper_bot",
+          "desc": "A Telegram bot to extract various types of archives like rar, tar, zip, 7z etc.\n\nJoin @NexaBotsUpdates ❤️",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "inmobot",
+          "handle": "inmobot",
+          "desc": "El asistente virtual inmobiliario que te alerta cuando registran un inmueble como tu lo solicitaste. @emiliodelagarza",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "dailyscorefootbot",
+          "handle": "dailyscorefootbot",
+          "desc": "If you have Telegram, you can contact @dailyscorefootbot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "CRM",
+          "handle": "icmanagerbot",
+          "desc": "You can contact @icmanagerbot right away.",
           "tags": [
             "Productivity",
             "Verified"

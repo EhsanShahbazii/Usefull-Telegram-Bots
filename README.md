@@ -2,7 +2,7 @@
 
 A curated, verified, and high-performance collection of the most useful Telegram bots to supercharge your messaging workflow.
 
-[![Bots Catalog](https://img.shields.io/badge/Bots-504%2B%20Verified-2ea44f?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BotFather)
+[![Bots Catalog](https://img.shields.io/badge/Bots-515%2B%20Verified-2ea44f?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BotFather)
 &nbsp;[![Status](https://img.shields.io/badge/Liveness-100%25%20Active-brightgreen?style=for-the-badge&logo=githubactions&logoColor=white)](#automated-health-checker)
 &nbsp;[![Awesome](https://img.shields.io/badge/Awesome-Yes-FF69B4?style=for-the-badge&logo=awesome-lists)](https://github.com/sindresorhus/awesome)
 &nbsp;[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-blueviolet?style=for-the-badge)](CONTRIBUTING.md)
@@ -364,7 +364,7 @@ A hand-picked shortlist of battle-tested, high-utility bots recommended for ever
   Natural language reminder bot: schedule reminders using plain English, with snooze and recurring alerts.
 - **[@remindmebot](https://t.me/remindmebot)** — **RemindMe** &nbsp; `Reminders` `Tasks` `Timer`  
   Simple, reliable timer and reminder assistant for tasks, meetings, and deadlines.
-- **[@ChatXrayBot](https://t.me/ChatXrayBot?start=awesome_ehsan)** — **Chat X-Ray** &nbsp; `WhatsApp` `Chat Analysis` `Relationships`  
+- **[@ChatXrayBot](https://t.me/ChatXrayBot)** — **Chat X-Ray** &nbsp; `WhatsApp` `Chat Analysis` `Relationships`  
   Analyzes an exported WhatsApp or Telegram chat (text only): toxicity index, signs of manipulation, reply stats and who contradicts themselves, with charts. 33 languages, full access with a channel subscription.
 - **[@NudgeRemindBot](https://t.me/NudgeRemindBot)** — **Nudge** &nbsp; `Reminders` `Time Zones` `Groups`  
   Set a reminder in the chat and it goes off in your own time zone. Free to use, with an optional upgrade paid in Telegram Stars.

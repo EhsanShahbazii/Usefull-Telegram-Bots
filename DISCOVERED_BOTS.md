@@ -4,15 +4,20 @@
 
 | Bot Name | Handle | Category | Description |
 | --- | --- | --- | --- |
-| **thenexasmusic_bot** | [@thenexasmusic_bot](https://t.me/thenexasmusic_bot) | `music-audio` | If you have Telegram, you can contact @thenexasmusic_bot right away. |
-| **bookdownbot** | [@bookdownbot](https://t.me/bookdownbot) | `productivity-utilities` | If you have Telegram, you can contact @bookdownbot right away. |
-| **filetobot** | [@filetobot](https://t.me/filetobot) | `productivity-utilities` | If you have Telegram, you can contact @filetobot right away. |
-| **WAIT What Anime Is This** | [@whatanimebot](https://t.me/whatanimebot) | `search-reference` | Send me any anime screenshot or GIF, and I'll tell you the exact anime, episode, and timestamp! Powered by @trace_moe |
-| **aio_pdfbot** | [@aio_pdfbot](https://t.me/aio_pdfbot) | `file-converters` | If you have Telegram, you can contact @aio_pdfbot right away. |
-| **Markdown to HTML** | [@mdtohtmlbot](https://t.me/mdtohtmlbot) | `productivity-utilities` | You can contact @mdtohtmlbot right away. |
-| **Go to Ks_AudioExtractorBot** | [@video_to_audio_bot](https://t.me/video_to_audio_bot) | `music-audio` | Go to @Ks_AudioExtractorBot |
-| **BeefyGuard** | [@beefyguard_bot](https://t.me/beefyguard_bot) | `productivity-utilities` | Anti-scammer bot
-Follow (and/or contact) @beefyguard for updates/support/queries/bug reports/feature reqs
-Dev @ravified |
-| **ImgTxtApp by LaVioLab** | [@get_text_out_bot](https://t.me/get_text_out_bot) | `file-converters` | Extract text from images, PDF files and Instagram carousels | https://imgtxtapp.laviolab.com |
-| **幻想找磁力自助NSFW** | [@telesaucenao_bot](https://t.me/telesaucenao_bot) | `privacy-security` | You can view and join @telesaucenao_bot right away. |
+| **otouto** | [@mokubot](https://t.me/mokubot) | `productivity-utilities` | ¯\_(ツ)_/¯ |
+| **WhereToEat** | [@where_to_eatbot](https://t.me/where_to_eatbot) | `productivity-utilities` | 🍴I can find where to eat around you. Please rate us ⭐️⭐️⭐️⭐️⭐️ at https://storebot.me/bot/where_to_eatbot |
+| **File Renamer Bot** | [@rename_ek_bot](https://t.me/rename_ek_bot) | `file-converters` | I Am A Simple TG File Renamer + Converter 😎.
+
+Join @EKBOTZ_UPDATE |
+| **Watermark bot wmarkme** | [@wmarkbot](https://t.me/wmarkbot) | `file-converters` | Set up watermark on photo or video https://wmark.me/ 		Channel: @wmark_me	Contact: @supersega |
+| **say what** | [@say_what_bot](https://t.me/say_what_bot) | `file-converters` | Add me to a group chat and I will convert all voice messages to text. Easy! |
+| **Nexa Unzipper Bot** | [@nexaunzipper_bot](https://t.me/nexaunzipper_bot) | `productivity-utilities` | A Telegram bot to extract various types of archives like rar, tar, zip, 7z etc.
+
+Join @NexaBotsUpdates ❤️ |
+| **inmobot** | [@inmobot](https://t.me/inmobot) | `productivity-utilities` | El asistente virtual inmobiliario que te alerta cuando registran un inmueble como tu lo solicitaste. @emiliodelagarza |
+| **dailyscorefootbot** | [@dailyscorefootbot](https://t.me/dailyscorefootbot) | `productivity-utilities` | If you have Telegram, you can contact @dailyscorefootbot right away. |
+| **CRM** | [@icmanagerbot](https://t.me/icmanagerbot) | `productivity-utilities` | You can contact @icmanagerbot right away. |
+| **OneDrive X** | [@onedrivexbot](https://t.me/onedrivexbot) | `cloud-torrent` | Remotely uploads files to Microsoft OneDrive
+
+Channel: @botxupdates
+Group: @botxsupport |
