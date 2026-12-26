@@ -831,6 +831,12 @@ CATALOG = [
                 "tags": ["WhatsApp", "Chat Analysis", "Relationships"]
             },
             {
+                "name": "NoSaveChat",
+                "handle": "NoSaveChatBot",
+                "desc": "Open a WhatsApp or Telegram chat by phone number without saving the contact; QR, text and inline mode. 33 languages, full access with a channel subscription.",
+                "tags": ["WhatsApp", "Contacts", "Privacy"]
+            },
+            {
                 "name": "Nudge",
                 "handle": "NudgeRemindBot",
                 "desc": "Set a reminder in the chat and it goes off in your own time zone. Free to use, with an optional upgrade paid in Telegram Stars.",
