@@ -105,6 +105,12 @@ CATALOG = [
                 "tags": ["Images", "Video", "Metadata", "Privacy"]
             },
             {
+                "name": "Video to MP3",
+                "handle": "VideoToMp3SoundBot",
+                "desc": "Turns your own video, voice message or song into an MP3 at up to 320 kbit/s; a Mini App trims it, changes the speed, removes noise and makes ringtones. Up to 2 GB and 5 minutes, 33 languages, full access with a channel subscription.",
+                "tags": ["Video", "MP3", "Audio", "Ringtone"]
+            },
+            {
                 "name": "Sticker Optimizer",
                 "handle": "Stickeroptimizerbot",
                 "desc": "Optimizes and formats PNG/WEBP pictures to exact Telegram sticker dimension and weight requirements.",
