@@ -21,7 +21,7 @@ Welcome to the ultimate directory of Telegram bots! Every single bot in this rep
 ## 🧭 Table of Contents
 
 - [🤖 AI, LLMs & Speech-to-Text](#ai-llms-speech-to-text) `(7)`
-- [🔄 File, Document & PDF Converters](#file-document-pdf-converters) `(7)`
+- [🔄 File, Document & PDF Converters](#file-document-pdf-converters) `(8)`
 - [📥 Media, Video & Social Downloaders](#media-video-social-downloaders) `(30)`
 - [🎵 Music, Audio & Podcasts](#music-audio-podcasts) `(25)`
 - [🍿 Movies, TV Shows & Streaming](#movies-tv-shows-streaming) `(11)`
@@ -96,6 +96,8 @@ A hand-picked shortlist of battle-tested, high-utility bots recommended for ever
   Add custom watermarks, logos, or brand labels to your images and photos effortlessly.
 - **[@AIMediaclean_bot](https://t.me/AIMediaclean_bot)** — **Media Clean** &nbsp; `Images` `Video` `Metadata` `Privacy`  
   Removes hidden AI metadata (C2PA, XMP, IPTC, editor tags) from photos and videos before posting to Instagram or TikTok; optional blur of selected areas. Up to 50 MB, HEIC supported, phone videos are not re-encoded.
+- **[@VideoToMp3SoundBot](https://t.me/VideoToMp3SoundBot?start=awesome_ehsan)** — **Video to MP3** &nbsp; `Video` `MP3` `Audio` `Ringtone`  
+  Turns your own video, voice message or song into an MP3 at up to 320 kbit/s; a Mini App trims it, changes the speed, removes noise and makes ringtones. Up to 2 GB and 5 minutes, 33 languages, full access with a channel subscription.
 - **[@Stickeroptimizerbot](https://t.me/Stickeroptimizerbot)** — **Sticker Optimizer** &nbsp; `Stickers` `Converter` `PNG` `WEBP`  
   Optimizes and formats PNG/WEBP pictures to exact Telegram sticker dimension and weight requirements.
 
