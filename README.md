@@ -35,7 +35,7 @@ Welcome to the ultimate directory of Telegram bots! Every single bot in this rep
 - [🔍 Search, Dictionaries & Reference](#search-dictionaries-reference) `(21)`
 - [🌐 Translation & Language Learning](#translation-language-learning) `(9)`
 - [🎨 Stickers, Themes & Visual Design](#stickers-themes-visual-design) `(15)`
-- [📊 Telegram User & Channel Utilities](#telegram-user-channel-utilities) `(17)`
+- [📊 Telegram User & Channel Utilities](#telegram-user-channel-utilities) `(18)`
 - [💰 Crypto, Finance & Payments](#crypto-finance-payments) `(7)`
 - [⚽ Sports & Live Event Alerts](#sports-live-event-alerts) `(2)`
 - [⭐ Featured Daily-Drivers](#featured-daily-drivers)
@@ -584,6 +584,8 @@ A hand-picked shortlist of battle-tested, high-utility bots recommended for ever
   A personal link where people can message you without their name showing. You can reply or block. Free, Pro optional.
 - **[@WhisperLockBot](https://t.me/WhisperLockBot)** — **WhisperLock** &nbsp; `Whisper` `Private` `Inline`  
   Posts a locked message into any chat, even one the bot has not joined, that only the person you name can open. Free, Pro optional.
+- **[@SubsFlowBot_bot](https://t.me/SubsFlowBot_bot?start=awesome_ehsan)** — **SubsFlow** &nbsp; `Promotion` `Channels` `Subscribers`  
+  Paid promotion for a channel, group or bot: visitors of the maintainer's own bots subscribe to you before they continue; measured traffic and a forecast are shown before you pay. From $20 in Telegram Stars or USDT, 33 languages.
 - **[@GiveawayDrawProBot](https://t.me/GiveawayDrawProBot)** — **Giveaway Draw** &nbsp; `Giveaway` `Random Draw` `Channels`  
   Posts a giveaway with a Join button in a channel or group and draws the winners at the deadline, with a hash anyone can check. Free, Pro optional.
 

@@ -1429,6 +1429,12 @@ CATALOG = [
                 "tags": ["Whisper", "Private", "Inline"]
             },
             {
+                "name": "SubsFlow",
+                "handle": "SubsFlowBot_bot",
+                "desc": "Paid promotion for a channel, group or bot: visitors of the maintainer's own bots subscribe to you before they continue; measured traffic and a forecast are shown before you pay. From $20 in Telegram Stars or USDT, 33 languages.",
+                "tags": ["Promotion", "Channels", "Subscribers"]
+            },
+            {
                 "name": "Giveaway Draw",
                 "handle": "GiveawayDrawProBot",
                 "desc": "Posts a giveaway with a Join button in a channel or group and draws the winners at the deadline, with a hash anyone can check. Free, Pro optional.",
