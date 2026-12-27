@@ -486,8 +486,8 @@ A hand-picked shortlist of battle-tested, high-utility bots recommended for ever
   Professional multilingual dictionary based on the Multitran database.
 - **[@Vajehyabbot](https://t.me/Vajehyabbot)** — **Vajehyab** &nbsp; `Dictionary` `Persian` `Vocabulary`  
   Comprehensive Persian dictionary bot for definitions, synonyms, and translations.
-- **[@miao6bot](https://t.me/miao6bot)** — **Miaosou Search** &nbsp; `Search` `Chinese` `Channels` `Groups`  
-  Chinese-language search bot for finding public Telegram groups, channels, videos and resources by keyword. Web version: https://miao6bot.cc/
+- **[@miao6bot](https://t.me/miao6bot?start=seo)** — **Miaosou Search** &nbsp; `Search` `Chinese` `Channels` `Groups`  
+  Chinese-language search bot for finding public Telegram groups, channels, videos and resources by keyword. Web version: https://miao6bot.cc/ Indexed about 3,200万+ public posts, 1,100万+ videos, 13.5万+ channels and groups, and 6.1万+ 18+ channels/groups.
 
 ---
 
