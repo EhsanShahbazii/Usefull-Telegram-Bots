@@ -1163,7 +1163,13 @@ CATALOG = [
                 "handle": "Vajehyabbot",
                 "desc": "Comprehensive Persian dictionary bot for definitions, synonyms, and translations.",
                 "tags": ["Dictionary", "Persian", "Vocabulary"]
-            }
+            },
+            {
+                "name": "Miaosou Search",
+                "handle": "miao6bot",
+                "desc": "Chinese-language search bot for finding public Telegram groups, channels, videos and resources by keyword. Web version: https://miao6bot.cc/",
+                "tags": ["Search", "Chinese", "Channels", "Groups"]
+            },
         ]
     },
     {

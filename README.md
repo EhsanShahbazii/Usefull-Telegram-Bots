@@ -2,7 +2,7 @@
 
 A curated, verified, and high-performance collection of the most useful Telegram bots to supercharge your messaging workflow.
 
-[![Bots Catalog](https://img.shields.io/badge/Bots-515%2B%20Verified-2ea44f?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BotFather)
+[![Bots Catalog](https://img.shields.io/badge/Bots-516%2B%20Verified-2ea44f?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BotFather)
 &nbsp;[![Status](https://img.shields.io/badge/Liveness-100%25%20Active-brightgreen?style=for-the-badge&logo=githubactions&logoColor=white)](#automated-health-checker)
 &nbsp;[![Awesome](https://img.shields.io/badge/Awesome-Yes-FF69B4?style=for-the-badge&logo=awesome-lists)](https://github.com/sindresorhus/awesome)
 &nbsp;[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-blueviolet?style=for-the-badge)](CONTRIBUTING.md)
@@ -32,7 +32,7 @@ Welcome to the ultimate directory of Telegram bots! Every single bot in this rep
 - [💻 Developers & DevOps Tools](#developers-devops-tools) `(13)`
 - [📚 Productivity, Reminders & Everyday Tools](#productivity-reminders-everyday-tools) `(32)`
 - [🎮 Games & Party](#games-party) `(3)`
-- [🔍 Search, Dictionaries & Reference](#search-dictionaries-reference) `(21)`
+- [🔍 Search, Dictionaries & Reference](#search-dictionaries-reference) `(22)`
 - [🌐 Translation & Language Learning](#translation-language-learning) `(9)`
 - [🎨 Stickers, Themes & Visual Design](#stickers-themes-visual-design) `(15)`
 - [📊 Telegram User & Channel Utilities](#telegram-user-channel-utilities) `(18)`
@@ -486,6 +486,8 @@ A hand-picked shortlist of battle-tested, high-utility bots recommended for ever
   Professional multilingual dictionary based on the Multitran database.
 - **[@Vajehyabbot](https://t.me/Vajehyabbot)** — **Vajehyab** &nbsp; `Dictionary` `Persian` `Vocabulary`  
   Comprehensive Persian dictionary bot for definitions, synonyms, and translations.
+- **[@miao6bot](https://t.me/miao6bot)** — **Miaosou Search** &nbsp; `Search` `Chinese` `Channels` `Groups`  
+  Chinese-language search bot for finding public Telegram groups, channels, videos and resources by keyword. Web version: https://miao6bot.cc/
 
 ---
 
