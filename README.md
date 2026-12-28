@@ -2,7 +2,7 @@
 
 A curated, verified, and high-performance collection of the most useful Telegram bots to supercharge your messaging workflow.
 
-[![Bots Catalog](https://img.shields.io/badge/Bots-515%2B%20Verified-2ea44f?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BotFather)
+[![Bots Catalog](https://img.shields.io/badge/Bots-528%2B%20Verified-2ea44f?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BotFather)
 &nbsp;[![Status](https://img.shields.io/badge/Liveness-100%25%20Active-brightgreen?style=for-the-badge&logo=githubactions&logoColor=white)](#automated-health-checker)
 &nbsp;[![Awesome](https://img.shields.io/badge/Awesome-Yes-FF69B4?style=for-the-badge&logo=awesome-lists)](https://github.com/sindresorhus/awesome)
 &nbsp;[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-blueviolet?style=for-the-badge)](CONTRIBUTING.md)
@@ -96,7 +96,7 @@ A hand-picked shortlist of battle-tested, high-utility bots recommended for ever
   Add custom watermarks, logos, or brand labels to your images and photos effortlessly.
 - **[@AIMediaclean_bot](https://t.me/AIMediaclean_bot)** — **Media Clean** &nbsp; `Images` `Video` `Metadata` `Privacy`  
   Removes hidden AI metadata (C2PA, XMP, IPTC, editor tags) from photos and videos before posting to Instagram or TikTok; optional blur of selected areas. Up to 50 MB, HEIC supported, phone videos are not re-encoded.
-- **[@VideoToMp3SoundBot](https://t.me/VideoToMp3SoundBot?start=awesome_ehsan)** — **Video to MP3** &nbsp; `Video` `MP3` `Audio` `Ringtone`  
+- **[@VideoToMp3SoundBot](https://t.me/VideoToMp3SoundBot)** — **Video to MP3** &nbsp; `Video` `MP3` `Audio` `Ringtone`  
   Turns your own video, voice message or song into an MP3 at up to 320 kbit/s; a Mini App trims it, changes the speed, removes noise and makes ringtones. Up to 2 GB and 5 minutes, 33 languages, full access with a channel subscription.
 - **[@Stickeroptimizerbot](https://t.me/Stickeroptimizerbot)** — **Sticker Optimizer** &nbsp; `Stickers` `Converter` `PNG` `WEBP`  
   Optimizes and formats PNG/WEBP pictures to exact Telegram sticker dimension and weight requirements.
@@ -368,7 +368,7 @@ A hand-picked shortlist of battle-tested, high-utility bots recommended for ever
   Simple, reliable timer and reminder assistant for tasks, meetings, and deadlines.
 - **[@ChatXrayBot](https://t.me/ChatXrayBot)** — **Chat X-Ray** &nbsp; `WhatsApp` `Chat Analysis` `Relationships`  
   Analyzes an exported WhatsApp or Telegram chat (text only): toxicity index, signs of manipulation, reply stats and who contradicts themselves, with charts. 33 languages, full access with a channel subscription.
-- **[@NoSaveChatBot](https://t.me/NoSaveChatBot?start=awesome_ehsan)** — **NoSaveChat** &nbsp; `WhatsApp` `Contacts` `Privacy`  
+- **[@NoSaveChatBot](https://t.me/NoSaveChatBot)** — **NoSaveChat** &nbsp; `WhatsApp` `Contacts` `Privacy`  
   Open a WhatsApp or Telegram chat by phone number without saving the contact; QR, text and inline mode. 33 languages, full access with a channel subscription.
 - **[@NudgeRemindBot](https://t.me/NudgeRemindBot)** — **Nudge** &nbsp; `Reminders` `Time Zones` `Groups`  
   Set a reminder in the chat and it goes off in your own time zone. Free to use, with an optional upgrade paid in Telegram Stars.
@@ -584,7 +584,7 @@ A hand-picked shortlist of battle-tested, high-utility bots recommended for ever
   A personal link where people can message you without their name showing. You can reply or block. Free, Pro optional.
 - **[@WhisperLockBot](https://t.me/WhisperLockBot)** — **WhisperLock** &nbsp; `Whisper` `Private` `Inline`  
   Posts a locked message into any chat, even one the bot has not joined, that only the person you name can open. Free, Pro optional.
-- **[@SubsFlowBot_bot](https://t.me/SubsFlowBot_bot?start=awesome_ehsan)** — **SubsFlow** &nbsp; `Promotion` `Channels` `Subscribers`  
+- **[@SubsFlowBot_bot](https://t.me/SubsFlowBot_bot)** — **SubsFlow** &nbsp; `Promotion` `Channels` `Subscribers`  
   Paid promotion for a channel, group or bot: visitors of the maintainer's own bots subscribe to you before they continue; measured traffic and a forecast are shown before you pay. From $20 in Telegram Stars or USDT, 33 languages.
 - **[@GiveawayDrawProBot](https://t.me/GiveawayDrawProBot)** — **Giveaway Draw** &nbsp; `Giveaway` `Random Draw` `Channels`  
   Posts a giveaway with a Join button in a channel or group and draws the winners at the deadline, with a hash anyone can check. Free, Pro optional.

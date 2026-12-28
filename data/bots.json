@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Useful Telegram Bots",
     "description": "Curated collection of the most useful, active, and verified Telegram bots.",
-    "total_bots": 515,
+    "total_bots": 528,
     "total_categories": 18,
     "updated_at": "Auto-Discovered & Verified",
     "version": "2.0.0"
@@ -1939,6 +1939,15 @@
             "Group",
             "Verified"
           ]
+        },
+        {
+          "name": "banvotebot",
+          "handle": "banvotebot",
+          "desc": "If you have Telegram, you can contact @banvotebot right away.",
+          "tags": [
+            "Group",
+            "Verified"
+          ]
         }
       ]
     },
@@ -2150,6 +2159,15 @@
           "name": "Kairo39s Son",
           "handle": "hiatuscbot",
           "desc": "I tried my best, here's the repo: https://github.com/HiHelloIII/Kairokangedbot",
+          "tags": [
+            "Developers",
+            "Verified"
+          ]
+        },
+        {
+          "name": "JSONiceBot  View JSON Interactively",
+          "handle": "jsonicebot",
+          "desc": "A Nice JSON Viewer!\t+ View Telegram message details & your account info stored on Telegram's servers in JSON format.",
           "tags": [
             "Developers",
             "Verified"
@@ -3938,6 +3956,60 @@
             "Productivity",
             "Verified"
           ]
+        },
+        {
+          "name": "El Bot del Tiempo",
+          "handle": "eltiempobot",
+          "desc": "Predicciones meteorológicas y notificaciones diarias para los municipios de España.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Text Utilities",
+          "handle": "textutilsbot",
+          "desc": "Inline bot for text transformations. Made by @kozalo (@kozaloru)",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Alia",
+          "handle": "cricketgroup1_bot",
+          "desc": "Cuteness Overloaded ♥️",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "andykras resume bot",
+          "handle": "andykrasbot",
+          "desc": "Andrey Krasnov / Resume",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "weatherman_bot",
+          "handle": "weatherman_bot",
+          "desc": "If you have Telegram, you can contact @weatherman_bot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "imgurimageuploadbot",
+          "handle": "imgurimageuploadbot",
+          "desc": "If you have Telegram, you can contact @imgurimageuploadbot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
         }
       ]
     },
@@ -4363,6 +4435,24 @@
           "name": "WAIT What Anime Is This",
           "handle": "whatanimebot",
           "desc": "Send me any anime screenshot or GIF, and I'll tell you the exact anime, episode, and timestamp! Powered by @trace_moe",
+          "tags": [
+            "Search",
+            "Verified"
+          ]
+        },
+        {
+          "name": "mashablenewsbot",
+          "handle": "mashablenewsbot",
+          "desc": "If you have Telegram, you can contact @mashablenewsbot right away.",
+          "tags": [
+            "Search",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Google Books Searcher Bot",
+          "handle": "googlebookssearchbot",
+          "desc": "Just send a book title or use inline mode anywhere to find millions of books in seconds!\n\n💼 Advertising: @arcom_uz",
           "tags": [
             "Search",
             "Verified"
