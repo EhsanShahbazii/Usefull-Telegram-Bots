@@ -2,7 +2,7 @@
 
 A curated, verified, and high-performance collection of the most useful Telegram bots to supercharge your messaging workflow.
 
-[![Bots Catalog](https://img.shields.io/badge/Bots-528%2B%20Verified-2ea44f?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BotFather)
+[![Bots Catalog](https://img.shields.io/badge/Bots-529%2B%20Verified-2ea44f?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BotFather)
 &nbsp;[![Status](https://img.shields.io/badge/Liveness-100%25%20Active-brightgreen?style=for-the-badge&logo=githubactions&logoColor=white)](#automated-health-checker)
 &nbsp;[![Awesome](https://img.shields.io/badge/Awesome-Yes-FF69B4?style=for-the-badge&logo=awesome-lists)](https://github.com/sindresorhus/awesome)
 &nbsp;[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-blueviolet?style=for-the-badge)](CONTRIBUTING.md)
@@ -36,7 +36,7 @@ Welcome to the ultimate directory of Telegram bots! Every single bot in this rep
 - [🌐 Translation & Language Learning](#translation-language-learning) `(9)`
 - [🎨 Stickers, Themes & Visual Design](#stickers-themes-visual-design) `(15)`
 - [📊 Telegram User & Channel Utilities](#telegram-user-channel-utilities) `(18)`
-- [💰 Crypto, Finance & Payments](#crypto-finance-payments) `(7)`
+- [💰 Crypto, Finance & Payments](#crypto-finance-payments) `(8)`
 - [⚽ Sports & Live Event Alerts](#sports-live-event-alerts) `(2)`
 - [⭐ Featured Daily-Drivers](#featured-daily-drivers)
 - [🧪 Automated Health Checker](#automated-health-checker)
@@ -600,6 +600,8 @@ A hand-picked shortlist of battle-tested, high-utility bots recommended for ever
   Query token smart contract addresses, liquidity pools, and live prices across DEXs.
 - **[@BitpontBot](https://t.me/BitpontBot)** — **Bitpont** &nbsp; `Crypto` `Swaps` `Bridge` `Quotes`  
   Compare estimated output, minimum received and fees for token swaps and cross-chain transfers without connecting a wallet.
+- **[@stargateton_bot](https://t.me/stargateton_bot)** — **StarGate** &nbsp; `Telegram Stars` `Crypto` `Swaps`  
+  Swap Telegram Stars for GRAM, USDT, ETH, BTC or BCH, and crypto between networks. The exact amount is shown before you pay.
 - **[@BTC_Change_Bot](https://t.me/BTC_Change_Bot)** — **BTC Banker** &nbsp; `Bitcoin` `P2P` `Wallet`  
   Reliable Bitcoin wallet, price ticker, and P2P trading bot.
 - **[@Octopocket_bot](https://t.me/Octopocket_bot)** — **Octopocket** &nbsp; `Wallet` `Crypto` `Transfers`  
