@@ -438,6 +438,8 @@ A hand-picked shortlist of battle-tested, high-utility bots recommended for ever
   Find-the-spy party game for group chats with 3 to 12 players. Secret roles arrive by private message, then the group votes out the spy. Free, Pro optional.
 - **[@PartyPackProBot](https://t.me/PartyPackProBot)** — **Party Pack** &nbsp; `Party Game` `Truth or Dare` `Groups`  
   Truth, dare, would you rather and never have I ever prompts for group chats, with no repeats until the whole pack has been shown. Free, Pro optional.
+- **[@NovaMinerRadmanBot](https://t.me/NovaMinerRadmanBot)** — **Nova Miner** &nbsp;`Mini Game` `Missions` `Leaderboard`
+    Earn NOVA, complete missions, play mini-games, climb the leaderboard and join gift events. NOVA are in-app points; gift events only when announced/funded by the developer
 
 ---
 
