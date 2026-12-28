@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Useful Telegram Bots",
     "description": "Curated collection of the most useful, active, and verified Telegram bots.",
-    "total_bots": 528,
+    "total_bots": 529,
     "total_categories": 18,
     "updated_at": "Auto-Discovered & Verified",
     "version": "2.0.0"
@@ -5021,6 +5021,16 @@
             "Swaps",
             "Bridge",
             "Quotes"
+          ]
+        },
+        {
+          "name": "StarGate",
+          "handle": "stargateton_bot",
+          "desc": "Swap Telegram Stars for GRAM, USDT, ETH, BTC or BCH, and crypto between networks. The exact amount is shown before you pay.",
+          "tags": [
+            "Telegram Stars",
+            "Crypto",
+            "Swaps"
           ]
         },
         {
