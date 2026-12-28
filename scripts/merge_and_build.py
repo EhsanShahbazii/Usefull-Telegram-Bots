@@ -1467,6 +1467,12 @@ CATALOG = [
                 "tags": ["Crypto", "Swaps", "Bridge", "Quotes"]
             },
             {
+                "name": "StarGate",
+                "handle": "stargateton_bot",
+                "desc": "Swap Telegram Stars for GRAM, USDT, ETH, BTC or BCH, and crypto between networks. The exact amount is shown before you pay.",
+                "tags": ["Telegram Stars", "Crypto", "Swaps"]
+            },
+            {
                 "name": "BTC Banker",
                 "handle": "BTC_Change_Bot",
                 "desc": "Reliable Bitcoin wallet, price ticker, and P2P trading bot.",
