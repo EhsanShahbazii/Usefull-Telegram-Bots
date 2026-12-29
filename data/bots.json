@@ -5091,6 +5091,17 @@
           ]
         },
         {
+          "name": "GiftRate",
+          "handle": "GiftRateApp",
+          "desc": "Telegram gift and username deal alerts when a listing is well below like-for-like market price, with a free price check by link. 24-hour free trial, then Pro is $5/month.",
+          "tags": [
+            "Gifts",
+            "NFT",
+            "Price Alerts",
+            "Deals"
+          ]
+        },
+        {
           "name": "PHP Index",
           "handle": "phpindexbot",
           "desc": "👤 Created by @NeleReal\n🌐 Other @NeleBots",
