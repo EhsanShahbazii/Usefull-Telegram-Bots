@@ -4552,6 +4552,18 @@
             "Languages",
             "Localization"
           ]
+},
+        {
+          "name": "US Citizenship Test — Civics Quiz",
+          "handle": "USACitizenTestBot",
+          "desc": "Free US citizenship test practice: all 128 questions of the 2025 civics test + the 2008 test, daily quiz, 20-question mock tests, reading & writing drills.",
+          "tags": [
+            "Education",
+            "Quiz",
+            "Citizenship",
+            "Civics",
+            "English"
+          ]
         }
       ]
     },
