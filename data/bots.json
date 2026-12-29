@@ -4030,6 +4030,17 @@
           ]
         },
         {
+          "name": "Mohiki",
+          "handle": "MohikiBot",
+          "desc": "Free Mini App game with living plush gifts: stack a tower that speeds up, race a bike as your own hero, grow by eating smaller rivals; weekly records with collectible prizes, one free gift box a day, gifts you send to friends in a chat. 33 languages, needs a channel subscription after the first game.",
+          "tags": [
+            "Mini App",
+            "Arcade",
+            "Gifts",
+            "Duels"
+          ]
+        },
+        {
           "name": "Spy Party",
           "handle": "SpyPartyProBot",
           "desc": "Find-the-spy party game for group chats with 3 to 12 players. Secret roles arrive by private message, then the group votes out the spy. Free, Pro optional.",
