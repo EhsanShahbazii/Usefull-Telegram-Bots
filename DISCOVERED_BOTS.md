@@ -4,15 +4,23 @@
 
 | Bot Name | Handle | Category | Description |
 | --- | --- | --- | --- |
-| **El Bot del Tiempo** | [@eltiempobot](https://t.me/eltiempobot) | `productivity-utilities` | Predicciones meteorológicas y notificaciones diarias para los municipios de España. |
-| **Text Utilities** | [@textutilsbot](https://t.me/textutilsbot) | `productivity-utilities` | Inline bot for text transformations. Made by @kozalo (@kozaloru) |
-| **mashablenewsbot** | [@mashablenewsbot](https://t.me/mashablenewsbot) | `search-reference` | If you have Telegram, you can contact @mashablenewsbot right away. |
-| **Alia** | [@cricketgroup1_bot](https://t.me/cricketgroup1_bot) | `productivity-utilities` | Cuteness Overloaded ♥️ |
-| **andykras resume bot** | [@andykrasbot](https://t.me/andykrasbot) | `productivity-utilities` | Andrey Krasnov / Resume |
-| **Google Books Searcher Bot** | [@googlebookssearchbot](https://t.me/googlebookssearchbot) | `search-reference` | Just send a book title or use inline mode anywhere to find millions of books in seconds!
+| **deezloadbot** | [@deezloadbot](https://t.me/deezloadbot) | `productivity-utilities` | If you have Telegram, you can contact @deezloadbot right away. |
+| **zer0bytemusicrobot** | [@zer0bytemusicrobot](https://t.me/zer0bytemusicrobot) | `music-audio` | If you have Telegram, you can contact @zer0bytemusicrobot right away. |
+| **Baymax  Group Assistant** | [@baymax_en_bot](https://t.me/baymax_en_bot) | `productivity-utilities` | Bot Support:
+https://t.me/baymax_support_group
 
-💼 Advertising: @arcom_uz |
-| **weatherman_bot** | [@weatherman_bot](https://t.me/weatherman_bot) | `productivity-utilities` | If you have Telegram, you can contact @weatherman_bot right away. |
-| **JSONiceBot  View JSON Interactively** | [@jsonicebot](https://t.me/jsonicebot) | `developers-devops` | A Nice JSON Viewer!	+ View Telegram message details & your account info stored on Telegram's servers in JSON format. |
-| **imgurimageuploadbot** | [@imgurimageuploadbot](https://t.me/imgurimageuploadbot) | `productivity-utilities` | If you have Telegram, you can contact @imgurimageuploadbot right away. |
-| **banvotebot** | [@banvotebot](https://t.me/banvotebot) | `group-moderation` | If you have Telegram, you can contact @banvotebot right away. |
+Website:
+https://en.group-bot.com
+
+Commands list in PM |
+| **fileindexrobot** | [@filesaverobot](https://t.me/filesaverobot) | `crypto-finance` | You can contact @filesaverobot right away. |
+| **Ser Músico Bot** | [@sermusicobot](https://t.me/sermusicobot) | `productivity-utilities` | Recursos útiles para músicos profesionales, amateurs y en formación. |
+| **Tadam Bot** | [@tadam_bot](https://t.me/tadam_bot) | `music-audio` | Tadam Bot is the bot for music recognition in Telegram. Bot operates on the basis of ACRCloud service. |
+| **Bitly short link bot** | [@bitlyshort_linkbot](https://t.me/bitlyshort_linkbot) | `telegram-utils` | Bitly Short Link  Generator 
+Channel :- @lntechnical 
+Developer :-  @mrlokaman
+Source :- https://bit.ly/2Tcqy6R |
+| **Lang Blocker Bot** | [@lang_blocker_bot](https://t.me/lang_blocker_bot) | `privacy-security` | Bot to manage chat groups. |
+| **AiogramShopBotDemo** | [@demo_aiogramshopbot](https://t.me/demo_aiogramshopbot) | `group-moderation` | This bot is for demonstrating the functionality of the AiogramShopBot repository by ilyarolf.
+Admin: @ilyarolf_dev. |
+| **Burn Background** | [@burnbgbot](https://t.me/burnbgbot) | `productivity-utilities` | With this bot you can remove background of any image. Author: @vychs |

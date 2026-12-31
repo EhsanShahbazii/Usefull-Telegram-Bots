@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Useful Telegram Bots",
     "description": "Curated collection of the most useful, active, and verified Telegram bots.",
-    "total_bots": 528,
+    "total_bots": 538,
     "total_categories": 18,
     "updated_at": "Auto-Discovered & Verified",
     "version": "2.0.0"
@@ -1227,6 +1227,24 @@
             "Music",
             "Verified"
           ]
+        },
+        {
+          "name": "zer0bytemusicrobot",
+          "handle": "zer0bytemusicrobot",
+          "desc": "If you have Telegram, you can contact @zer0bytemusicrobot right away.",
+          "tags": [
+            "Music",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Tadam Bot",
+          "handle": "tadam_bot",
+          "desc": "Tadam Bot is the bot for music recognition in Telegram. Bot operates on the basis of ACRCloud service.",
+          "tags": [
+            "Music",
+            "Verified"
+          ]
         }
       ]
     },
@@ -1558,6 +1576,15 @@
           "name": "幻想找磁力自助NSFW",
           "handle": "telesaucenao_bot",
           "desc": "You can view and join @telesaucenao_bot right away.",
+          "tags": [
+            "Privacy",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Lang Blocker Bot",
+          "handle": "lang_blocker_bot",
+          "desc": "Bot to manage chat groups.",
           "tags": [
             "Privacy",
             "Verified"
@@ -1944,6 +1971,15 @@
           "name": "banvotebot",
           "handle": "banvotebot",
           "desc": "If you have Telegram, you can contact @banvotebot right away.",
+          "tags": [
+            "Group",
+            "Verified"
+          ]
+        },
+        {
+          "name": "AiogramShopBotDemo",
+          "handle": "demo_aiogramshopbot",
+          "desc": "This bot is for demonstrating the functionality of the AiogramShopBot repository by ilyarolf.\nAdmin: @ilyarolf_dev.",
           "tags": [
             "Group",
             "Verified"
@@ -4010,6 +4046,42 @@
             "Productivity",
             "Verified"
           ]
+        },
+        {
+          "name": "deezloadbot",
+          "handle": "deezloadbot",
+          "desc": "If you have Telegram, you can contact @deezloadbot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Baymax  Group Assistant",
+          "handle": "baymax_en_bot",
+          "desc": "Bot Support:\nhttps://t.me/baymax_support_group\n\nWebsite:\nhttps://en.group-bot.com\n\nCommands list in PM",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Ser Músico Bot",
+          "handle": "sermusicobot",
+          "desc": "Recursos útiles para músicos profesionales, amateurs y en formación.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Burn Background",
+          "handle": "burnbgbot",
+          "desc": "With this bot you can remove background of any image. Author: @vychs",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
         }
       ]
     },
@@ -4981,6 +5053,15 @@
             "Telegram",
             "Verified"
           ]
+        },
+        {
+          "name": "Bitly short link bot",
+          "handle": "bitlyshort_linkbot",
+          "desc": "Bitly Short Link  Generator \nChannel :- @lntechnical \nDeveloper :-  @mrlokaman\nSource :- https://bit.ly/2Tcqy6R",
+          "tags": [
+            "Telegram",
+            "Verified"
+          ]
         }
       ]
     },
@@ -5094,6 +5175,15 @@
           "name": "PHP Index",
           "handle": "phpindexbot",
           "desc": "👤 Created by @NeleReal\n🌐 Other @NeleBots",
+          "tags": [
+            "Crypto",
+            "Verified"
+          ]
+        },
+        {
+          "name": "fileindexrobot",
+          "handle": "filesaverobot",
+          "desc": "You can contact @filesaverobot right away.",
           "tags": [
             "Crypto",
             "Verified"
