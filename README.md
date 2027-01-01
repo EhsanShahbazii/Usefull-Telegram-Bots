@@ -31,7 +31,7 @@ Welcome to the ultimate directory of Telegram bots! Every single bot in this rep
 - [👥 Group Moderation & Administration](#group-moderation-administration) `(14)`
 - [💻 Developers & DevOps Tools](#developers-devops-tools) `(13)`
 - [📚 Productivity, Reminders & Everyday Tools](#productivity-reminders-everyday-tools) `(32)`
-- [🎮 Games & Party](#games-party) `(3)`
+- [🎮 Games & Party](#games-party) `(4)`
 - [🔍 Search, Dictionaries & Reference](#search-dictionaries-reference) `(21)`
 - [🌐 Translation & Language Learning](#translation-language-learning) `(9)`
 - [🎨 Stickers, Themes & Visual Design](#stickers-themes-visual-design) `(15)`
@@ -434,6 +434,8 @@ A hand-picked shortlist of battle-tested, high-utility bots recommended for ever
 
 - **[@CrushCheckProBot](https://t.me/CrushCheckProBot)** — **Crush Check** &nbsp; `Mutual Like` `Friends` `Private`  
   Share your link and friends secretly choose Like, Just friends or Skip. Names are shown only when two people like each other. Free, Pro optional.
+- **[@MohikiBot](https://t.me/MohikiBot?start=awesome_ehsan)** — **Mohiki** &nbsp; `Mini App` `Arcade` `Gifts` `Duels`  
+  Free Mini App game with living plush gifts: stack a tower that speeds up, race a bike as your own hero, grow by eating smaller rivals; weekly records with collectible prizes, one free gift box a day, gifts you send to friends in a chat. 33 languages, needs a channel subscription after the first game.
 - **[@SpyPartyProBot](https://t.me/SpyPartyProBot)** — **Spy Party** &nbsp; `Party Game` `Groups` `Social Deduction`  
   Find-the-spy party game for group chats with 3 to 12 players. Secret roles arrive by private message, then the group votes out the spy. Free, Pro optional.
 - **[@PartyPackProBot](https://t.me/PartyPackProBot)** — **Party Pack** &nbsp; `Party Game` `Truth or Dare` `Groups`  
