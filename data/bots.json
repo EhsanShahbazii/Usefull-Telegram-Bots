@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Useful Telegram Bots",
     "description": "Curated collection of the most useful, active, and verified Telegram bots.",
-    "total_bots": 538,
+    "total_bots": 548,
     "total_categories": 18,
     "updated_at": "Auto-Discovered & Verified",
     "version": "2.0.0"
@@ -1245,6 +1245,15 @@
             "Music",
             "Verified"
           ]
+        },
+        {
+          "name": "YandexMusic Bot",
+          "handle": "yandex_music_bot",
+          "desc": "🇷🇺 Неофициальный бот Яндекс.Музыки\n🇬🇧 Non-official Yandex.Music bot\nПоддержка/Support: @yandex_music_support_bot",
+          "tags": [
+            "Music",
+            "Verified"
+          ]
         }
       ]
     },
@@ -1585,6 +1594,15 @@
           "name": "Lang Blocker Bot",
           "handle": "lang_blocker_bot",
           "desc": "Bot to manage chat groups.",
+          "tags": [
+            "Privacy",
+            "Verified"
+          ]
+        },
+        {
+          "name": "SafeDNS",
+          "handle": "safednsbot",
+          "desc": "Bot to protect you from phishing and malware links.",
           "tags": [
             "Privacy",
             "Verified"
@@ -4082,6 +4100,60 @@
             "Productivity",
             "Verified"
           ]
+        },
+        {
+          "name": "Zodiac",
+          "handle": "zodiac_bot",
+          "desc": "You can contact @zodiac_bot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Telegram",
+          "handle": "safe_bot",
+          "desc": "You can contact @safe_bot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "Ibiza Party Calendar",
+          "handle": "ibizapartycalendarbot",
+          "desc": "You can contact @ibizapartycalendarbot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "ReName Bot",
+          "handle": "renamebot",
+          "desc": "This is a file rename bot.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "AutoMemeBot",
+          "handle": "automemebot",
+          "desc": "You can contact @automemebot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
+        },
+        {
+          "name": "BOTLIST",
+          "handle": "renamerockersbot",
+          "desc": "You can view and join @renamerockersbot right away.",
+          "tags": [
+            "Productivity",
+            "Verified"
+          ]
         }
       ]
     },
@@ -4815,6 +4887,15 @@
             "Stickers",
             "Verified"
           ]
+        },
+        {
+          "name": "Bettergram",
+          "handle": "bettergrambot",
+          "desc": "🚀 Perhaps, this is the best and simple bot that makes cool fonts. Very Bettergram. Wow!",
+          "tags": [
+            "Stickers",
+            "Verified"
+          ]
         }
       ]
     },
@@ -5184,6 +5265,15 @@
           "name": "fileindexrobot",
           "handle": "filesaverobot",
           "desc": "You can contact @filesaverobot right away.",
+          "tags": [
+            "Crypto",
+            "Verified"
+          ]
+        },
+        {
+          "name": "PepeGun - Ton Trading Bot",
+          "handle": "pepegunbot",
+          "desc": "⚡️ Fastest TON trading bot 💎 Limit orders, copy trading, snipes. 0.3% fee\t↗️ pepegun.app\t↗️ Community: @pepegun",
           "tags": [
             "Crypto",
             "Verified"
