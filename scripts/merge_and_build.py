@@ -1439,6 +1439,12 @@ CATALOG = [
                 "handle": "GiveawayDrawProBot",
                 "desc": "Posts a giveaway with a Join button in a channel or group and draws the winners at the deadline, with a hash anyone can check. Free, Pro optional.",
                 "tags": ["Giveaway", "Random Draw", "Channels"]
+            },
+            {
+                "name": "Treehouse",
+                "handle": "TreehouseIMBot",
+                "desc": "Turns a public channel, group or bot into a small website with its latest posts. Free, paid plan optional.",
+                "tags": ["Website", "Channels", "Groups"]
             }
         ]
     },

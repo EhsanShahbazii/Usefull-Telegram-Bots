@@ -2,7 +2,7 @@
 
 A curated, verified, and high-performance collection of the most useful Telegram bots to supercharge your messaging workflow.
 
-[![Bots Catalog](https://img.shields.io/badge/Bots-548%2B%20Verified-2ea44f?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BotFather)
+[![Bots Catalog](https://img.shields.io/badge/Bots-549%2B%20Verified-2ea44f?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BotFather)
 &nbsp;[![Status](https://img.shields.io/badge/Liveness-100%25%20Active-brightgreen?style=for-the-badge&logo=githubactions&logoColor=white)](#automated-health-checker)
 &nbsp;[![Awesome](https://img.shields.io/badge/Awesome-Yes-FF69B4?style=for-the-badge&logo=awesome-lists)](https://github.com/sindresorhus/awesome)
 &nbsp;[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-blueviolet?style=for-the-badge)](CONTRIBUTING.md)
@@ -35,7 +35,7 @@ Welcome to the ultimate directory of Telegram bots! Every single bot in this rep
 - [🔍 Search, Dictionaries & Reference](#search-dictionaries-reference) `(21)`
 - [🌐 Translation & Language Learning](#translation-language-learning) `(9)`
 - [🎨 Stickers, Themes & Visual Design](#stickers-themes-visual-design) `(15)`
-- [📊 Telegram User & Channel Utilities](#telegram-user-channel-utilities) `(18)`
+- [📊 Telegram User & Channel Utilities](#telegram-user-channel-utilities) `(19)`
 - [💰 Crypto, Finance & Payments](#crypto-finance-payments) `(7)`
 - [⚽ Sports & Live Event Alerts](#sports-live-event-alerts) `(2)`
 - [⭐ Featured Daily-Drivers](#featured-daily-drivers)
@@ -588,6 +588,8 @@ A hand-picked shortlist of battle-tested, high-utility bots recommended for ever
   Paid promotion for a channel, group or bot: visitors of the maintainer's own bots subscribe to you before they continue; measured traffic and a forecast are shown before you pay. From $20 in Telegram Stars or USDT, 33 languages.
 - **[@GiveawayDrawProBot](https://t.me/GiveawayDrawProBot)** — **Giveaway Draw** &nbsp; `Giveaway` `Random Draw` `Channels`  
   Posts a giveaway with a Join button in a channel or group and draws the winners at the deadline, with a hash anyone can check. Free, Pro optional.
+- **[@TreehouseIMBot](https://t.me/TreehouseIMBot)** — **Treehouse** &nbsp; `Website` `Channels` `Groups`  
+  Turns a public channel, group or bot into a small website with its latest posts. Free, paid plan optional.
 
 ---
 
